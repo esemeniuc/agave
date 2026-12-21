@@ -1,0 +1,13 @@
+2026-12-21T12:27:09Z
+6.8.0-151-generic
+Model name:                              AMD EPYC 9354P 32-Core Processor
+BIOS Model name:                         AMD EPYC 9354P 32-Core Processor                 CPU @ 3.2GHz
+0d1ee9a3d1fedd3c2a638aa9e55e67abe22209038674628c5a97d36e096b5e26  bin/bench-baseline
+d1f4354fd314a207a32aaa7ccc71388246dc16f15fb3bee7575a7732bda50e82  bin/bench-pr16636
+CONFIGS=rewards 1206 1 1206
+CTR_REPS=3
+EVENT_SETS=cycles:u,ex_ret_instr:u,ls_dispatch.ld_dispatch:u,ls_dispatch.store_dispatch:u,ls_stlf:u
+NICE=5
+REPS=10
+SLOTS=10000
+WARMUP=500

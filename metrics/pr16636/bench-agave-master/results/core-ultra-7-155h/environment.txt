@@ -1,0 +1,12 @@
+2026-12-21T11:43:19Z
+7.2.15-arch1-1
+Model name:                              Intel(R) Core(TM) Ultra 7 155H
+9eda506f3c0bf9fa3a3df266d41187876f818d59917bb04ff8a150e694387f0e  bin/bench-baseline
+cc39156da6a8f8f0d414dafcd6c0e256cb3c9e7ffec1bf7320f07cf5ea66a8cb  bin/bench-pr16636
+CONFIGS=rewards 1206 1 1206
+CTR_REPS=3
+EVENT_SETS=cpu_core/cycles/u,cpu_core/instructions/u,cpu_core/mem_inst_retired.all_loads/u,cpu_core/mem_inst_retired.all_stores/u
+NICE=0
+REPS=10
+SLOTS=10000
+WARMUP=500

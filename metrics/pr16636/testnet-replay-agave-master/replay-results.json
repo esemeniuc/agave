@@ -1,0 +1,674 @@
+{
+ "perf-0-baseline": {
+  "variant": "baseline",
+  "label": "perf-0-baseline",
+  "exit_code": 0,
+  "profiled": true,
+  "profile_exit_code": -2,
+  "wall_seconds": 121.0589108299464,
+  "replay_observed_seconds": 61.40609113313258,
+  "replay_us": 61403977,
+  "slots": 9000,
+  "store_accounts_unfrozen": {
+   "write_to_cache_us": 698516,
+   "num_initial_accounts_to_store": 3914624,
+   "num_accounts_stored": 3914621,
+   "num_duplicate_accounts_skipped": 0,
+   "num_ephemeral_accounts_skipped": 3,
+   "num_ancestors_zero_lamport_skipped": 0,
+   "account_data_bytes_stored": 15957978536,
+   "reports": 61
+  },
+  "bank": {
+   "slot": 478719378,
+   "hash": "4u76auRv79h2MfBRQoFRbRSyYTyJeioppsg8YzEb5VX3"
+  },
+  "live_hashes_checked": 9000,
+  "canonical_slots_sha256": "9f9aaec35b07610a89e89f4e7e0fcbcbad4bedb3234d14e1238db10e1dbc183e",
+  "correctness": "all recorded slot hashes match the first baseline and the live validator"
+ },
+ "perf-0-pr16636": {
+  "variant": "pr16636",
+  "label": "perf-0-pr16636",
+  "exit_code": 0,
+  "profiled": true,
+  "profile_exit_code": -2,
+  "wall_seconds": 121.49604021012783,
+  "replay_observed_seconds": 61.56474049692042,
+  "replay_us": 61561679,
+  "slots": 9000,
+  "store_accounts_unfrozen": {
+   "write_to_cache_us": 679789,
+   "num_initial_accounts_to_store": 3906784,
+   "num_accounts_stored": 3906781,
+   "num_duplicate_accounts_skipped": 0,
+   "num_ephemeral_accounts_skipped": 3,
+   "num_ancestors_zero_lamport_skipped": 0,
+   "account_data_bytes_stored": 15926253817,
+   "reports": 61
+  },
+  "bank": {
+   "slot": 478719378,
+   "hash": "4u76auRv79h2MfBRQoFRbRSyYTyJeioppsg8YzEb5VX3"
+  },
+  "live_hashes_checked": 9000,
+  "canonical_slots_sha256": "9f9aaec35b07610a89e89f4e7e0fcbcbad4bedb3234d14e1238db10e1dbc183e",
+  "correctness": "all recorded slot hashes match the first baseline and the live validator"
+ },
+ "perf-1-baseline": {
+  "variant": "baseline",
+  "label": "perf-1-baseline",
+  "exit_code": 0,
+  "profiled": true,
+  "profile_exit_code": -2,
+  "wall_seconds": 121.55797515716404,
+  "replay_observed_seconds": 61.486701902002096,
+  "replay_us": 61486571,
+  "slots": 9000,
+  "store_accounts_unfrozen": {
+   "write_to_cache_us": 690282,
+   "num_initial_accounts_to_store": 3910241,
+   "num_accounts_stored": 3910238,
+   "num_duplicate_accounts_skipped": 0,
+   "num_ephemeral_accounts_skipped": 3,
+   "num_ancestors_zero_lamport_skipped": 0,
+   "account_data_bytes_stored": 15940201060,
+   "reports": 61
+  },
+  "bank": {
+   "slot": 478719378,
+   "hash": "4u76auRv79h2MfBRQoFRbRSyYTyJeioppsg8YzEb5VX3"
+  },
+  "live_hashes_checked": 9000,
+  "canonical_slots_sha256": "9f9aaec35b07610a89e89f4e7e0fcbcbad4bedb3234d14e1238db10e1dbc183e",
+  "correctness": "all recorded slot hashes match the first baseline and the live validator"
+ },
+ "perf-1-pr16636": {
+  "variant": "pr16636",
+  "label": "perf-1-pr16636",
+  "exit_code": 0,
+  "profiled": true,
+  "profile_exit_code": -2,
+  "wall_seconds": 122.07032029284164,
+  "replay_observed_seconds": 61.90640716208145,
+  "replay_us": 61903821,
+  "slots": 9000,
+  "store_accounts_unfrozen": {
+   "write_to_cache_us": 758902,
+   "num_initial_accounts_to_store": 3886680,
+   "num_accounts_stored": 3886677,
+   "num_duplicate_accounts_skipped": 0,
+   "num_ephemeral_accounts_skipped": 3,
+   "num_ancestors_zero_lamport_skipped": 0,
+   "account_data_bytes_stored": 15844954480,
+   "reports": 61
+  },
+  "bank": {
+   "slot": 478719378,
+   "hash": "4u76auRv79h2MfBRQoFRbRSyYTyJeioppsg8YzEb5VX3"
+  },
+  "live_hashes_checked": 9000,
+  "canonical_slots_sha256": "9f9aaec35b07610a89e89f4e7e0fcbcbad4bedb3234d14e1238db10e1dbc183e",
+  "correctness": "all recorded slot hashes match the first baseline and the live validator"
+ },
+ "perf-2-baseline": {
+  "variant": "baseline",
+  "label": "perf-2-baseline",
+  "exit_code": 0,
+  "profiled": true,
+  "profile_exit_code": -2,
+  "wall_seconds": 112.48549501597881,
+  "replay_observed_seconds": 61.71351289190352,
+  "replay_us": 61711161,
+  "slots": 9000,
+  "store_accounts_unfrozen": {
+   "write_to_cache_us": 673349,
+   "num_initial_accounts_to_store": 3897628,
+   "num_accounts_stored": 3897625,
+   "num_duplicate_accounts_skipped": 0,
+   "num_ephemeral_accounts_skipped": 3,
+   "num_ancestors_zero_lamport_skipped": 0,
+   "account_data_bytes_stored": 15889191636,
+   "reports": 61
+  },
+  "bank": {
+   "slot": 478719378,
+   "hash": "4u76auRv79h2MfBRQoFRbRSyYTyJeioppsg8YzEb5VX3"
+  },
+  "live_hashes_checked": 9000,
+  "canonical_slots_sha256": "9f9aaec35b07610a89e89f4e7e0fcbcbad4bedb3234d14e1238db10e1dbc183e",
+  "correctness": "all recorded slot hashes match the first baseline and the live validator"
+ },
+ "perf-2-pr16636": {
+  "variant": "pr16636",
+  "label": "perf-2-pr16636",
+  "exit_code": 0,
+  "profiled": true,
+  "profile_exit_code": -2,
+  "wall_seconds": 122.10315247788094,
+  "replay_observed_seconds": 61.548466673120856,
+  "replay_us": 61543640,
+  "slots": 9000,
+  "store_accounts_unfrozen": {
+   "write_to_cache_us": 660117,
+   "num_initial_accounts_to_store": 3907647,
+   "num_accounts_stored": 3907644,
+   "num_duplicate_accounts_skipped": 0,
+   "num_ephemeral_accounts_skipped": 3,
+   "num_ancestors_zero_lamport_skipped": 0,
+   "account_data_bytes_stored": 15929778085,
+   "reports": 61
+  },
+  "bank": {
+   "slot": 478719378,
+   "hash": "4u76auRv79h2MfBRQoFRbRSyYTyJeioppsg8YzEb5VX3"
+  },
+  "live_hashes_checked": 9000,
+  "canonical_slots_sha256": "9f9aaec35b07610a89e89f4e7e0fcbcbad4bedb3234d14e1238db10e1dbc183e",
+  "correctness": "all recorded slot hashes match the first baseline and the live validator"
+ },
+ "perf-3-baseline": {
+  "variant": "baseline",
+  "label": "perf-3-baseline",
+  "exit_code": 0,
+  "profiled": true,
+  "profile_exit_code": -2,
+  "wall_seconds": 122.00975415692665,
+  "replay_observed_seconds": 61.729089081985876,
+  "replay_us": 61727272,
+  "slots": 9000,
+  "store_accounts_unfrozen": {
+   "write_to_cache_us": 689736,
+   "num_initial_accounts_to_store": 3898505,
+   "num_accounts_stored": 3898502,
+   "num_duplicate_accounts_skipped": 0,
+   "num_ephemeral_accounts_skipped": 3,
+   "num_ancestors_zero_lamport_skipped": 0,
+   "account_data_bytes_stored": 15892719899,
+   "reports": 61
+  },
+  "bank": {
+   "slot": 478719378,
+   "hash": "4u76auRv79h2MfBRQoFRbRSyYTyJeioppsg8YzEb5VX3"
+  },
+  "live_hashes_checked": 9000,
+  "canonical_slots_sha256": "9f9aaec35b07610a89e89f4e7e0fcbcbad4bedb3234d14e1238db10e1dbc183e",
+  "correctness": "all recorded slot hashes match the first baseline and the live validator"
+ },
+ "perf-3-pr16636": {
+  "variant": "pr16636",
+  "label": "perf-3-pr16636",
+  "exit_code": 0,
+  "profiled": true,
+  "profile_exit_code": -2,
+  "wall_seconds": 122.60658479994163,
+  "replay_observed_seconds": 61.779193070018664,
+  "replay_us": 61778300,
+  "slots": 9000,
+  "store_accounts_unfrozen": {
+   "write_to_cache_us": 691807,
+   "num_initial_accounts_to_store": 3893293,
+   "num_accounts_stored": 3893290,
+   "num_duplicate_accounts_skipped": 0,
+   "num_ephemeral_accounts_skipped": 3,
+   "num_ancestors_zero_lamport_skipped": 0,
+   "account_data_bytes_stored": 15871393413,
+   "reports": 61
+  },
+  "bank": {
+   "slot": 478719378,
+   "hash": "4u76auRv79h2MfBRQoFRbRSyYTyJeioppsg8YzEb5VX3"
+  },
+  "live_hashes_checked": 9000,
+  "canonical_slots_sha256": "9f9aaec35b07610a89e89f4e7e0fcbcbad4bedb3234d14e1238db10e1dbc183e",
+  "correctness": "all recorded slot hashes match the first baseline and the live validator"
+ },
+ "perf-4-baseline": {
+  "variant": "baseline",
+  "label": "perf-4-baseline",
+  "exit_code": 0,
+  "profiled": true,
+  "profile_exit_code": -2,
+  "wall_seconds": 122.01338717993349,
+  "replay_observed_seconds": 61.57958906120621,
+  "replay_us": 61576507,
+  "slots": 9000,
+  "store_accounts_unfrozen": {
+   "write_to_cache_us": 681728,
+   "num_initial_accounts_to_store": 3907649,
+   "num_accounts_stored": 3907646,
+   "num_duplicate_accounts_skipped": 0,
+   "num_ephemeral_accounts_skipped": 3,
+   "num_ancestors_zero_lamport_skipped": 0,
+   "account_data_bytes_stored": 15929778165,
+   "reports": 61
+  },
+  "bank": {
+   "slot": 478719378,
+   "hash": "4u76auRv79h2MfBRQoFRbRSyYTyJeioppsg8YzEb5VX3"
+  },
+  "live_hashes_checked": 9000,
+  "canonical_slots_sha256": "9f9aaec35b07610a89e89f4e7e0fcbcbad4bedb3234d14e1238db10e1dbc183e",
+  "correctness": "all recorded slot hashes match the first baseline and the live validator"
+ },
+ "perf-4-pr16636": {
+  "variant": "pr16636",
+  "label": "perf-4-pr16636",
+  "exit_code": 0,
+  "profiled": true,
+  "profile_exit_code": -2,
+  "wall_seconds": 123.06901667499915,
+  "replay_observed_seconds": 61.751145981950685,
+  "replay_us": 61747707,
+  "slots": 9000,
+  "store_accounts_unfrozen": {
+   "write_to_cache_us": 655086,
+   "num_initial_accounts_to_store": 3894164,
+   "num_accounts_stored": 3894161,
+   "num_duplicate_accounts_skipped": 0,
+   "num_ephemeral_accounts_skipped": 3,
+   "num_ancestors_zero_lamport_skipped": 0,
+   "account_data_bytes_stored": 15875079196,
+   "reports": 61
+  },
+  "bank": {
+   "slot": 478719378,
+   "hash": "4u76auRv79h2MfBRQoFRbRSyYTyJeioppsg8YzEb5VX3"
+  },
+  "live_hashes_checked": 9000,
+  "canonical_slots_sha256": "9f9aaec35b07610a89e89f4e7e0fcbcbad4bedb3234d14e1238db10e1dbc183e",
+  "correctness": "all recorded slot hashes match the first baseline and the live validator"
+ },
+ "trial-0-baseline": {
+  "variant": "baseline",
+  "label": "trial-0-baseline",
+  "exit_code": 0,
+  "profiled": false,
+  "profile_exit_code": null,
+  "wall_seconds": 119.1172138650436,
+  "replay_observed_seconds": 60.948419723892584,
+  "replay_us": 60944336,
+  "slots": 9000,
+  "store_accounts_unfrozen": {
+   "write_to_cache_us": 740118,
+   "num_initial_accounts_to_store": 3882721,
+   "num_accounts_stored": 3882718,
+   "num_duplicate_accounts_skipped": 0,
+   "num_ephemeral_accounts_skipped": 3,
+   "num_ancestors_zero_lamport_skipped": 0,
+   "account_data_bytes_stored": 15829094530,
+   "reports": 60
+  },
+  "bank": {
+   "slot": 478719378,
+   "hash": "4u76auRv79h2MfBRQoFRbRSyYTyJeioppsg8YzEb5VX3"
+  },
+  "live_hashes_checked": 9000,
+  "canonical_slots_sha256": "9f9aaec35b07610a89e89f4e7e0fcbcbad4bedb3234d14e1238db10e1dbc183e",
+  "correctness": "all recorded slot hashes match the first baseline and the live validator"
+ },
+ "trial-0-pr16636": {
+  "variant": "pr16636",
+  "label": "trial-0-pr16636",
+  "exit_code": 0,
+  "profiled": false,
+  "profile_exit_code": null,
+  "wall_seconds": 120.65596107300371,
+  "replay_observed_seconds": 62.02017571916804,
+  "replay_us": 62018986,
+  "slots": 9000,
+  "store_accounts_unfrozen": {
+   "write_to_cache_us": 652207,
+   "num_initial_accounts_to_store": 3880544,
+   "num_accounts_stored": 3880541,
+   "num_duplicate_accounts_skipped": 0,
+   "num_ephemeral_accounts_skipped": 3,
+   "num_ancestors_zero_lamport_skipped": 0,
+   "account_data_bytes_stored": 15820435185,
+   "reports": 61
+  },
+  "bank": {
+   "slot": 478719378,
+   "hash": "4u76auRv79h2MfBRQoFRbRSyYTyJeioppsg8YzEb5VX3"
+  },
+  "live_hashes_checked": 9000,
+  "canonical_slots_sha256": "9f9aaec35b07610a89e89f4e7e0fcbcbad4bedb3234d14e1238db10e1dbc183e",
+  "correctness": "all recorded slot hashes match the first baseline and the live validator"
+ },
+ "trial-1-baseline": {
+  "variant": "baseline",
+  "label": "trial-1-baseline",
+  "exit_code": 0,
+  "profiled": false,
+  "profile_exit_code": null,
+  "wall_seconds": 121.15856038592756,
+  "replay_observed_seconds": 61.19501310912892,
+  "replay_us": 61194879,
+  "slots": 9000,
+  "store_accounts_unfrozen": {
+   "write_to_cache_us": 681183,
+   "num_initial_accounts_to_store": 3926843,
+   "num_accounts_stored": 3926840,
+   "num_duplicate_accounts_skipped": 0,
+   "num_ephemeral_accounts_skipped": 3,
+   "num_ancestors_zero_lamport_skipped": 0,
+   "account_data_bytes_stored": 16007334344,
+   "reports": 61
+  },
+  "bank": {
+   "slot": 478719378,
+   "hash": "4u76auRv79h2MfBRQoFRbRSyYTyJeioppsg8YzEb5VX3"
+  },
+  "live_hashes_checked": 9000,
+  "canonical_slots_sha256": "9f9aaec35b07610a89e89f4e7e0fcbcbad4bedb3234d14e1238db10e1dbc183e",
+  "correctness": "all recorded slot hashes match the first baseline and the live validator"
+ },
+ "trial-1-pr16636": {
+  "variant": "pr16636",
+  "label": "trial-1-pr16636",
+  "exit_code": 0,
+  "profiled": false,
+  "profile_exit_code": null,
+  "wall_seconds": 120.05501497304067,
+  "replay_observed_seconds": 60.94613007991575,
+  "replay_us": 60945857,
+  "slots": 9000,
+  "store_accounts_unfrozen": {
+   "write_to_cache_us": 634383,
+   "num_initial_accounts_to_store": 3879206,
+   "num_accounts_stored": 3879203,
+   "num_duplicate_accounts_skipped": 0,
+   "num_ephemeral_accounts_skipped": 3,
+   "num_ancestors_zero_lamport_skipped": 0,
+   "account_data_bytes_stored": 15814984027,
+   "reports": 60
+  },
+  "bank": {
+   "slot": 478719378,
+   "hash": "4u76auRv79h2MfBRQoFRbRSyYTyJeioppsg8YzEb5VX3"
+  },
+  "live_hashes_checked": 9000,
+  "canonical_slots_sha256": "9f9aaec35b07610a89e89f4e7e0fcbcbad4bedb3234d14e1238db10e1dbc183e",
+  "correctness": "all recorded slot hashes match the first baseline and the live validator"
+ },
+ "trial-2-baseline": {
+  "variant": "baseline",
+  "label": "trial-2-baseline",
+  "exit_code": 0,
+  "profiled": false,
+  "profile_exit_code": null,
+  "wall_seconds": 121.95563234598376,
+  "replay_observed_seconds": 61.00760241597891,
+  "replay_us": 61003415,
+  "slots": 9000,
+  "store_accounts_unfrozen": {
+   "write_to_cache_us": 655440,
+   "num_initial_accounts_to_store": 3876526,
+   "num_accounts_stored": 3876523,
+   "num_duplicate_accounts_skipped": 0,
+   "num_ephemeral_accounts_skipped": 3,
+   "num_ancestors_zero_lamport_skipped": 0,
+   "account_data_bytes_stored": 15804396927,
+   "reports": 60
+  },
+  "bank": {
+   "slot": 478719378,
+   "hash": "4u76auRv79h2MfBRQoFRbRSyYTyJeioppsg8YzEb5VX3"
+  },
+  "live_hashes_checked": 9000,
+  "canonical_slots_sha256": "9f9aaec35b07610a89e89f4e7e0fcbcbad4bedb3234d14e1238db10e1dbc183e",
+  "correctness": "all recorded slot hashes match the first baseline and the live validator"
+ },
+ "trial-2-pr16636": {
+  "variant": "pr16636",
+  "label": "trial-2-pr16636",
+  "exit_code": 0,
+  "profiled": false,
+  "profile_exit_code": null,
+  "wall_seconds": 120.23454382596537,
+  "replay_observed_seconds": 61.00330821797252,
+  "replay_us": 61001297,
+  "slots": 9000,
+  "store_accounts_unfrozen": {
+   "write_to_cache_us": 671665,
+   "num_initial_accounts_to_store": 3877429,
+   "num_accounts_stored": 3877426,
+   "num_duplicate_accounts_skipped": 0,
+   "num_ephemeral_accounts_skipped": 3,
+   "num_ancestors_zero_lamport_skipped": 0,
+   "account_data_bytes_stored": 15808083703,
+   "reports": 60
+  },
+  "bank": {
+   "slot": 478719378,
+   "hash": "4u76auRv79h2MfBRQoFRbRSyYTyJeioppsg8YzEb5VX3"
+  },
+  "live_hashes_checked": 9000,
+  "canonical_slots_sha256": "9f9aaec35b07610a89e89f4e7e0fcbcbad4bedb3234d14e1238db10e1dbc183e",
+  "correctness": "all recorded slot hashes match the first baseline and the live validator"
+ },
+ "trial-3-baseline": {
+  "variant": "baseline",
+  "label": "trial-3-baseline",
+  "exit_code": 0,
+  "profiled": false,
+  "profile_exit_code": null,
+  "wall_seconds": 111.57346991007216,
+  "replay_observed_seconds": 61.20470347511582,
+  "replay_us": 61204282,
+  "slots": 9000,
+  "store_accounts_unfrozen": {
+   "write_to_cache_us": 741098,
+   "num_initial_accounts_to_store": 3928573,
+   "num_accounts_stored": 3928570,
+   "num_duplicate_accounts_skipped": 0,
+   "num_ephemeral_accounts_skipped": 3,
+   "num_ancestors_zero_lamport_skipped": 0,
+   "account_data_bytes_stored": 16014390484,
+   "reports": 61
+  },
+  "bank": {
+   "slot": 478719378,
+   "hash": "4u76auRv79h2MfBRQoFRbRSyYTyJeioppsg8YzEb5VX3"
+  },
+  "live_hashes_checked": 9000,
+  "canonical_slots_sha256": "9f9aaec35b07610a89e89f4e7e0fcbcbad4bedb3234d14e1238db10e1dbc183e",
+  "correctness": "all recorded slot hashes match the first baseline and the live validator"
+ },
+ "trial-3-pr16636": {
+  "variant": "pr16636",
+  "label": "trial-3-pr16636",
+  "exit_code": 0,
+  "profiled": false,
+  "profile_exit_code": null,
+  "wall_seconds": 121.00376172107644,
+  "replay_observed_seconds": 61.36874239705503,
+  "replay_us": 61367528,
+  "slots": 9000,
+  "store_accounts_unfrozen": {
+   "write_to_cache_us": 660547,
+   "num_initial_accounts_to_store": 3917670,
+   "num_accounts_stored": 3917667,
+   "num_duplicate_accounts_skipped": 0,
+   "num_ephemeral_accounts_skipped": 3,
+   "num_ancestors_zero_lamport_skipped": 0,
+   "account_data_bytes_stored": 15970319822,
+   "reports": 61
+  },
+  "bank": {
+   "slot": 478719378,
+   "hash": "4u76auRv79h2MfBRQoFRbRSyYTyJeioppsg8YzEb5VX3"
+  },
+  "live_hashes_checked": 9000,
+  "canonical_slots_sha256": "9f9aaec35b07610a89e89f4e7e0fcbcbad4bedb3234d14e1238db10e1dbc183e",
+  "correctness": "all recorded slot hashes match the first baseline and the live validator"
+ },
+ "trial-4-baseline": {
+  "variant": "baseline",
+  "label": "trial-4-baseline",
+  "exit_code": 0,
+  "profiled": false,
+  "profile_exit_code": null,
+  "wall_seconds": 120.54494418203831,
+  "replay_observed_seconds": 60.77506133890711,
+  "replay_us": 60774532,
+  "slots": 9000,
+  "store_accounts_unfrozen": {
+   "write_to_cache_us": 637917,
+   "num_initial_accounts_to_store": 3891102,
+   "num_accounts_stored": 3891099,
+   "num_duplicate_accounts_skipped": 0,
+   "num_ephemeral_accounts_skipped": 3,
+   "num_ancestors_zero_lamport_skipped": 0,
+   "account_data_bytes_stored": 15862740777,
+   "reports": 60
+  },
+  "bank": {
+   "slot": 478719378,
+   "hash": "4u76auRv79h2MfBRQoFRbRSyYTyJeioppsg8YzEb5VX3"
+  },
+  "live_hashes_checked": 9000,
+  "canonical_slots_sha256": "9f9aaec35b07610a89e89f4e7e0fcbcbad4bedb3234d14e1238db10e1dbc183e",
+  "correctness": "all recorded slot hashes match the first baseline and the live validator"
+ },
+ "trial-4-pr16636": {
+  "variant": "pr16636",
+  "label": "trial-4-pr16636",
+  "exit_code": 0,
+  "profiled": false,
+  "profile_exit_code": null,
+  "wall_seconds": 121.05058696912602,
+  "replay_observed_seconds": 60.94831522391178,
+  "replay_us": 60943930,
+  "slots": 9000,
+  "store_accounts_unfrozen": {
+   "write_to_cache_us": 693612,
+   "num_initial_accounts_to_store": 3881410,
+   "num_accounts_stored": 3881407,
+   "num_duplicate_accounts_skipped": 0,
+   "num_ephemeral_accounts_skipped": 3,
+   "num_ancestors_zero_lamport_skipped": 0,
+   "account_data_bytes_stored": 15823963295,
+   "reports": 60
+  },
+  "bank": {
+   "slot": 478719378,
+   "hash": "4u76auRv79h2MfBRQoFRbRSyYTyJeioppsg8YzEb5VX3"
+  },
+  "live_hashes_checked": 9000,
+  "canonical_slots_sha256": "9f9aaec35b07610a89e89f4e7e0fcbcbad4bedb3234d14e1238db10e1dbc183e",
+  "correctness": "all recorded slot hashes match the first baseline and the live validator"
+ },
+ "trial-5-baseline": {
+  "variant": "baseline",
+  "label": "trial-5-baseline",
+  "exit_code": 0,
+  "profiled": false,
+  "profile_exit_code": null,
+  "wall_seconds": 120.67336176894605,
+  "replay_observed_seconds": 61.00083846109919,
+  "replay_us": 61000084,
+  "slots": 9000,
+  "store_accounts_unfrozen": {
+   "write_to_cache_us": 695909,
+   "num_initial_accounts_to_store": 3875654,
+   "num_accounts_stored": 3875651,
+   "num_duplicate_accounts_skipped": 0,
+   "num_ephemeral_accounts_skipped": 3,
+   "num_ancestors_zero_lamport_skipped": 0,
+   "account_data_bytes_stored": 15801026050,
+   "reports": 60
+  },
+  "bank": {
+   "slot": 478719378,
+   "hash": "4u76auRv79h2MfBRQoFRbRSyYTyJeioppsg8YzEb5VX3"
+  },
+  "live_hashes_checked": 9000,
+  "canonical_slots_sha256": "9f9aaec35b07610a89e89f4e7e0fcbcbad4bedb3234d14e1238db10e1dbc183e",
+  "correctness": "all recorded slot hashes match the first baseline and the live validator"
+ },
+ "trial-5-pr16636": {
+  "variant": "pr16636",
+  "label": "trial-5-pr16636",
+  "exit_code": 0,
+  "profiled": false,
+  "profile_exit_code": null,
+  "wall_seconds": 122.01708414079621,
+  "replay_observed_seconds": 61.25014007999562,
+  "replay_us": 61245208,
+  "slots": 9000,
+  "store_accounts_unfrozen": {
+   "write_to_cache_us": 648939,
+   "num_initial_accounts_to_store": 3923369,
+   "num_accounts_stored": 3923366,
+   "num_duplicate_accounts_skipped": 0,
+   "num_ephemeral_accounts_skipped": 3,
+   "num_ancestors_zero_lamport_skipped": 0,
+   "account_data_bytes_stored": 15993228988,
+   "reports": 61
+  },
+  "bank": {
+   "slot": 478719378,
+   "hash": "4u76auRv79h2MfBRQoFRbRSyYTyJeioppsg8YzEb5VX3"
+  },
+  "live_hashes_checked": 9000,
+  "canonical_slots_sha256": "9f9aaec35b07610a89e89f4e7e0fcbcbad4bedb3234d14e1238db10e1dbc183e",
+  "correctness": "all recorded slot hashes match the first baseline and the live validator"
+ },
+ "warmup-baseline": {
+  "variant": "baseline",
+  "label": "warmup-baseline",
+  "exit_code": 0,
+  "profiled": false,
+  "profile_exit_code": null,
+  "wall_seconds": 119.86501590488479,
+  "replay_observed_seconds": 62.00048302998766,
+  "replay_us": 61999183,
+  "slots": 9000,
+  "store_accounts_unfrozen": {
+   "write_to_cache_us": 729714,
+   "num_initial_accounts_to_store": 3883181,
+   "num_accounts_stored": 3883178,
+   "num_duplicate_accounts_skipped": 0,
+   "num_ephemeral_accounts_skipped": 3,
+   "num_ancestors_zero_lamport_skipped": 0,
+   "account_data_bytes_stored": 15831017138,
+   "reports": 61
+  },
+  "bank": {
+   "slot": 478719378,
+   "hash": "4u76auRv79h2MfBRQoFRbRSyYTyJeioppsg8YzEb5VX3"
+  },
+  "live_hashes_checked": 9000,
+  "canonical_slots_sha256": "9f9aaec35b07610a89e89f4e7e0fcbcbad4bedb3234d14e1238db10e1dbc183e",
+  "correctness": "all recorded slot hashes match the first baseline and the live validator"
+ },
+ "warmup-pr16636": {
+  "variant": "pr16636",
+  "label": "warmup-pr16636",
+  "exit_code": 0,
+  "profiled": false,
+  "profile_exit_code": null,
+  "wall_seconds": 118.98378273681737,
+  "replay_observed_seconds": 60.885915843071416,
+  "replay_us": 60881570,
+  "slots": 9000,
+  "store_accounts_unfrozen": {
+   "write_to_cache_us": 647818,
+   "num_initial_accounts_to_store": 3881843,
+   "num_accounts_stored": 3881840,
+   "num_duplicate_accounts_skipped": 0,
+   "num_ephemeral_accounts_skipped": 3,
+   "num_ancestors_zero_lamport_skipped": 0,
+   "account_data_bytes_stored": 15825727350,
+   "reports": 60
+  },
+  "bank": {
+   "slot": 478719378,
+   "hash": "4u76auRv79h2MfBRQoFRbRSyYTyJeioppsg8YzEb5VX3"
+  },
+  "live_hashes_checked": 9000,
+  "canonical_slots_sha256": "9f9aaec35b07610a89e89f4e7e0fcbcbad4bedb3234d14e1238db10e1dbc183e",
+  "correctness": "all recorded slot hashes match the first baseline and the live validator"
+ }
+}

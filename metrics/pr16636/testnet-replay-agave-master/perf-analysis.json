@@ -1,0 +1,1342 @@
+[
+ {
+  "label": "perf-0-baseline",
+  "variant": "baseline",
+  "samples": 99534,
+  "total_period": 363756458034,
+  "replay_us": 61403977,
+  "inclusive": {
+   "store_accounts_unfrozen": 2312377933,
+   "write_accounts_to_cache": 2064582387,
+   "cache_store_path": 1821049624,
+   "AccountsCache::store": 1821049624,
+   "AccountsCache::slot_cache_writer": 0,
+   "SlotCacheWriter::store": 0,
+   "SlotCache::insert": 0,
+   "is_ancestor_zero_lamport": 0,
+   "flush_accounts_cache": 8180453608,
+   "AccountsDb::load": 2311457804
+  },
+  "inclusive_percent": {
+   "store_accounts_unfrozen": 0.6356939875370856,
+   "write_accounts_to_cache": 0.5675727100924831,
+   "cache_store_path": 0.5006233109488294,
+   "AccountsCache::store": 0.5006233109488294,
+   "AccountsCache::slot_cache_writer": 0.0,
+   "SlotCacheWriter::store": 0.0,
+   "SlotCache::insert": 0.0,
+   "is_ancestor_zero_lamport": 0.0,
+   "flush_accounts_cache": 2.2488820273358225,
+   "AccountsDb::load": 0.6354410356018889
+  },
+  "top_leaf": [
+   [
+    "_blake3_compress_in_place_avx512",
+    14.361385526553903
+   ],
+   [
+    "_blake3_hash_many_avx512",
+    8.296992885602329
+   ],
+   [
+    "__mulx_mont_384",
+    6.980036686146418
+   ],
+   [
+    "__mulx_384",
+    6.933474452470785
+   ],
+   [
+    "_RNvMs_NtNtCs7BQ23uT8V9D_14solana_runtime4bank16accounts_lt_hashNtB4_27AccountsLtHashAsyncProgress6finish",
+    5.766670112572773
+   ],
+   [
+    "[unknown]",
+    4.264034289268956
+   ],
+   [
+    "__mulx_by_1_mont_384",
+    3.052497674133981
+   ],
+   [
+    "sub_mod_384x384",
+    2.805863373852735
+   ],
+   [
+    "_RNvXsb_NtCsgIrrxA641RM_9hashbrown3rawINtB5_8RawTableTNtCsiV8L4clddkt_14solana_address7AddressTyNtNtCs9Vc9zGzfuhH_11solana_vote12vote_account11VoteAccountEEENtNtCsiNekjdl96nZ_4core5clone5Clone5cloneCs7BQ23uT8V9D_14solana_runtime",
+    2.598654605086477
+   ],
+   [
+    "_blake3_xof_many_avx512",
+    2.2691981219006903
+   ],
+   [
+    "__subx_mod_384x384",
+    2.041722516801561
+   ],
+   [
+    "__mulx_mont_383_nonred",
+    1.6982683343652387
+   ],
+   [
+    "__add_mod_384_a_is_loaded",
+    1.5111099532661005
+   ],
+   [
+    "_RNvMs_NtNtCsefhmGVPU1h7_19solana_vote_program10vote_state7handlerNtB4_16VoteStateHandler16serialize_padded",
+    1.0550487704719413
+   ],
+   [
+    "add_mod_384x384",
+    0.9254594252964009
+   ],
+   [
+    "__sub_mod_384",
+    0.8783784184255916
+   ],
+   [
+    "sync_regs",
+    0.7656668733946362
+   ],
+   [
+    "_RNvMsn_NtCs5SeityxpVkl_5alloc4syncINtB5_3ArcINtNtNtNtCs6dJFaLZZr4u_3std11collections4hash3map7HashMapNtCsiV8L4clddkt_14solana_address7AddressTyNtNtCs9Vc9zGzfuhH_11solana_vote12vote_account11VoteAccountEEE9drop_slowB2l_",
+    0.6918960343969358
+   ],
+   [
+    "_RNvMsi_NtNtNtCs5SeityxpVkl_5alloc11collections5btree3mapINtB5_8BTreeMapyNtCsiV8L4clddkt_14solana_address7AddressE6insertCs7BQ23uT8V9D_14solana_runtime",
+    0.673823076639618
+   ],
+   [
+    "__redx_tail_mont_384",
+    0.6459171297462953
+   ],
+   [
+    "_RINvMs_NtNtCs7BQ23uT8V9D_14solana_runtime4bank16accounts_lt_hashNtB5_27AccountsLtHashAsyncProgress12send_chunkedINtNtNtNtCsiNekjdl96nZ_4core4iter8adapters3map3MapINtNtNtB1V_3ops5range5RangejENCNCINvMB5_NtB7_4Bank42enqueue_off_chain_accounts_lt_hash_updatesTyRSTNtCsiV8L4clddkt_14solana_address7AddressNtCscz4bYlaEtIP_14solana_account17AccountSharedDataEEEs_00EEB9_",
+    0.5778462258403485
+   ],
+   [
+    "_RNvMNtNtCs7BQ23uT8V9D_14solana_runtime25block_component_processor11vote_rewardNtB2_9VoteState7try_new",
+    0.5737977192984732
+   ],
+   [
+    "mul_382x$1",
+    0.5492164506982489
+   ],
+   [
+    "_RINvYNtNtNtCs6dJFaLZZr4u_3std4hash6random11RandomStateNtNtCsiNekjdl96nZ_4core4hash11BuildHasher8hash_oneRNtCsiV8L4clddkt_14solana_address7AddressECs7BQ23uT8V9D_14solana_runtime",
+    0.49194718649716396
+   ],
+   [
+    "__subx_mod_384",
+    0.4679829964258355
+   ]
+  ],
+  "reported_accounts_stored": 3914621
+ },
+ {
+  "label": "perf-0-pr16636",
+  "variant": "pr16636",
+  "samples": 99716,
+  "total_period": 364514769997,
+  "replay_us": 61561679,
+  "inclusive": {
+   "store_accounts_unfrozen": 2002746219,
+   "write_accounts_to_cache": 1818731354,
+   "cache_store_path": 1308931433,
+   "AccountsCache::store": 0,
+   "AccountsCache::slot_cache_writer": 26414578,
+   "SlotCacheWriter::store": 1282516855,
+   "SlotCache::insert": 0,
+   "is_ancestor_zero_lamport": 0,
+   "flush_accounts_cache": 8027745071,
+   "AccountsDb::load": 2356070421
+  },
+  "inclusive_percent": {
+   "store_accounts_unfrozen": 0.5494280023321093,
+   "write_accounts_to_cache": 0.4989458600031402,
+   "cache_store_path": 0.35908872307445117,
+   "AccountsCache::store": 0.0,
+   "AccountsCache::slot_cache_writer": 0.007246504167778276,
+   "SlotCacheWriter::store": 0.3518422189066729,
+   "SlotCache::insert": 0.0,
+   "is_ancestor_zero_lamport": 0.0,
+   "flush_accounts_cache": 2.202309956072855,
+   "AccountsDb::load": 0.6463580120551469
+  },
+  "top_leaf": [
+   [
+    "_blake3_compress_in_place_avx512",
+    14.23618994462888
+   ],
+   [
+    "_blake3_hash_many_avx512",
+    8.393820322631045
+   ],
+   [
+    "__mulx_mont_384",
+    6.956589592023581
+   ],
+   [
+    "__mulx_384",
+    6.559699708792813
+   ],
+   [
+    "_RNvMs_NtNtCs7BQ23uT8V9D_14solana_runtime4bank16accounts_lt_hashNtB4_27AccountsLtHashAsyncProgress6finish",
+    5.805607977469382
+   ],
+   [
+    "[unknown]",
+    4.315860362291898
+   ],
+   [
+    "sub_mod_384x384",
+    2.9551818989635605
+   ],
+   [
+    "__mulx_by_1_mont_384",
+    2.9255168933450255
+   ],
+   [
+    "_RNvXsb_NtCsgIrrxA641RM_9hashbrown3rawINtB5_8RawTableTNtCsiV8L4clddkt_14solana_address7AddressTyNtNtCs9Vc9zGzfuhH_11solana_vote12vote_account11VoteAccountEEENtNtCsiNekjdl96nZ_4core5clone5Clone5cloneCs7BQ23uT8V9D_14solana_runtime",
+    2.5597506021708782
+   ],
+   [
+    "_blake3_xof_many_avx512",
+    2.32043826675929
+   ],
+   [
+    "__subx_mod_384x384",
+    2.055430618644524
+   ],
+   [
+    "__mulx_mont_383_nonred",
+    1.7109866845865613
+   ],
+   [
+    "__add_mod_384_a_is_loaded",
+    1.5796926599290861
+   ],
+   [
+    "_RNvMs_NtNtCsefhmGVPU1h7_19solana_vote_program10vote_state7handlerNtB4_16VoteStateHandler16serialize_padded",
+    1.1382000087497541
+   ],
+   [
+    "add_mod_384x384",
+    0.9612298058673554
+   ],
+   [
+    "__sub_mod_384",
+    0.930451339469156
+   ],
+   [
+    "_RNvMsn_NtCs5SeityxpVkl_5alloc4syncINtB5_3ArcINtNtNtNtCs6dJFaLZZr4u_3std11collections4hash3map7HashMapNtCsiV8L4clddkt_14solana_address7AddressTyNtNtCs9Vc9zGzfuhH_11solana_vote12vote_account11VoteAccountEEE9drop_slowB2l_",
+    0.7288785812497711
+   ],
+   [
+    "sync_regs",
+    0.7230890199652795
+   ],
+   [
+    "_RNvMsi_NtNtNtCs5SeityxpVkl_5alloc11collections5btree3mapINtB5_8BTreeMapyNtCsiV8L4clddkt_14solana_address7AddressE6insertCs7BQ23uT8V9D_14solana_runtime",
+    0.6493510370017326
+   ],
+   [
+    "_RINvYNtNtNtCs6dJFaLZZr4u_3std4hash6random11RandomStateNtNtCsiNekjdl96nZ_4core4hash11BuildHasher8hash_oneRNtCsiV8L4clddkt_14solana_address7AddressECs7BQ23uT8V9D_14solana_runtime",
+    0.6392779313220088
+   ],
+   [
+    "__redx_tail_mont_384",
+    0.6341480423465486
+   ],
+   [
+    "_RINvMs_NtNtCs7BQ23uT8V9D_14solana_runtime4bank16accounts_lt_hashNtB5_27AccountsLtHashAsyncProgress12send_chunkedINtNtNtNtCsiNekjdl96nZ_4core4iter8adapters3map3MapINtNtNtB1V_3ops5range5RangejENCNCINvMB5_NtB7_4Bank42enqueue_off_chain_accounts_lt_hash_updatesTyRSTNtCsiV8L4clddkt_14solana_address7AddressNtCscz4bYlaEtIP_14solana_account17AccountSharedDataEEEs_00EEB9_",
+    0.5428880785863044
+   ],
+   [
+    "mul_382x$1",
+    0.5401719724597731
+   ],
+   [
+    "_RNvMNtNtCs7BQ23uT8V9D_14solana_runtime25block_component_processor11vote_rewardNtB2_9VoteState7try_new",
+    0.5335470883706596
+   ],
+   [
+    "_RNvMs1_NtCs2AWJ4kUjcrh_19solana_lattice_hash5batchNtB5_11Accumulator14commit_message.llvm.7842394176594006341",
+    0.4897889265268164
+   ]
+  ],
+  "reported_accounts_stored": 3906781
+ },
+ {
+  "label": "perf-1-baseline",
+  "variant": "baseline",
+  "samples": 99465,
+  "total_period": 363387143191,
+  "replay_us": 61486571,
+  "inclusive": {
+   "store_accounts_unfrozen": 2274884661,
+   "write_accounts_to_cache": 2086369023,
+   "cache_store_path": 1777629781,
+   "AccountsCache::store": 1777629781,
+   "AccountsCache::slot_cache_writer": 0,
+   "SlotCacheWriter::store": 0,
+   "SlotCache::insert": 0,
+   "is_ancestor_zero_lamport": 0,
+   "flush_accounts_cache": 8093915549,
+   "AccountsDb::load": 2415005035
+  },
+  "inclusive_percent": {
+   "store_accounts_unfrozen": 0.6260223300757499,
+   "write_accounts_to_cache": 0.5741449751576332,
+   "cache_store_path": 0.48918345470072383,
+   "AccountsCache::store": 0.48918345470072383,
+   "AccountsCache::slot_cache_writer": 0.0,
+   "SlotCacheWriter::store": 0.0,
+   "SlotCache::insert": 0.0,
+   "is_ancestor_zero_lamport": 0.0,
+   "flush_accounts_cache": 2.2273533064282782,
+   "AccountsDb::load": 0.6645818599395655
+  },
+  "top_leaf": [
+   [
+    "_blake3_compress_in_place_avx512",
+    14.501285498233091
+   ],
+   [
+    "_blake3_hash_many_avx512",
+    8.328715400118643
+   ],
+   [
+    "__mulx_384",
+    6.852538456461475
+   ],
+   [
+    "__mulx_mont_384",
+    6.822313640845951
+   ],
+   [
+    "_RNvMs_NtNtCs7BQ23uT8V9D_14solana_runtime4bank16accounts_lt_hashNtB4_27AccountsLtHashAsyncProgress6finish",
+    5.7015273234667205
+   ],
+   [
+    "[unknown]",
+    4.195356090786864
+   ],
+   [
+    "sub_mod_384x384",
+    3.0235485412385716
+   ],
+   [
+    "__mulx_by_1_mont_384",
+    2.960275649143116
+   ],
+   [
+    "_RNvXsb_NtCsgIrrxA641RM_9hashbrown3rawINtB5_8RawTableTNtCsiV8L4clddkt_14solana_address7AddressTyNtNtCs9Vc9zGzfuhH_11solana_vote12vote_account11VoteAccountEEENtNtCsiNekjdl96nZ_4core5clone5Clone5cloneCs7BQ23uT8V9D_14solana_runtime",
+    2.5600174602518524
+   ],
+   [
+    "_blake3_xof_many_avx512",
+    2.2061274811768166
+   ],
+   [
+    "__subx_mod_384x384",
+    2.0368145086271485
+   ],
+   [
+    "__mulx_mont_383_nonred",
+    1.7642232258696984
+   ],
+   [
+    "__add_mod_384_a_is_loaded",
+    1.5614992949867619
+   ],
+   [
+    "_RNvMs_NtNtCsefhmGVPU1h7_19solana_vote_program10vote_state7handlerNtB4_16VoteStateHandler16serialize_padded",
+    1.1035780850100594
+   ],
+   [
+    "add_mod_384x384",
+    0.9385584132257958
+   ],
+   [
+    "__sub_mod_384",
+    0.9189533987570934
+   ],
+   [
+    "_RNvMsn_NtCs5SeityxpVkl_5alloc4syncINtB5_3ArcINtNtNtNtCs6dJFaLZZr4u_3std11collections4hash3map7HashMapNtCsiV8L4clddkt_14solana_address7AddressTyNtNtCs9Vc9zGzfuhH_11solana_vote12vote_account11VoteAccountEEE9drop_slowB2l_",
+    0.7236599616343085
+   ],
+   [
+    "_RNvMsi_NtNtNtCs5SeityxpVkl_5alloc11collections5btree3mapINtB5_8BTreeMapyNtCsiV8L4clddkt_14solana_address7AddressE6insertCs7BQ23uT8V9D_14solana_runtime",
+    0.6674373492419337
+   ],
+   [
+    "sync_regs",
+    0.6458397893198016
+   ],
+   [
+    "__redx_tail_mont_384",
+    0.6198641256870389
+   ],
+   [
+    "mul_382x$1",
+    0.5708363217764428
+   ],
+   [
+    "_RINvMs_NtNtCs7BQ23uT8V9D_14solana_runtime4bank16accounts_lt_hashNtB5_27AccountsLtHashAsyncProgress12send_chunkedINtNtNtNtCsiNekjdl96nZ_4core4iter8adapters3map3MapINtNtNtB1V_3ops5range5RangejENCNCINvMB5_NtB7_4Bank42enqueue_off_chain_accounts_lt_hash_updatesTyRSTNtCsiV8L4clddkt_14solana_address7AddressNtCscz4bYlaEtIP_14solana_account17AccountSharedDataEEEs_00EEB9_",
+    0.5514325951115898
+   ],
+   [
+    "_RNvMNtNtCs7BQ23uT8V9D_14solana_runtime25block_component_processor11vote_rewardNtB2_9VoteState7try_new",
+    0.531521841427613
+   ],
+   [
+    "__subx_mod_384",
+    0.5038061616389466
+   ],
+   [
+    "_RNvMs1_NtCs2AWJ4kUjcrh_19solana_lattice_hash5batchNtB5_11Accumulator14commit_message.llvm.7842394176594006341",
+    0.4526167325450758
+   ]
+  ],
+  "reported_accounts_stored": 3910238
+ },
+ {
+  "label": "perf-1-pr16636",
+  "variant": "pr16636",
+  "samples": 100076,
+  "total_period": 365616437231,
+  "replay_us": 61903821,
+  "inclusive": {
+   "store_accounts_unfrozen": 2181989237,
+   "write_accounts_to_cache": 1999975317,
+   "cache_store_path": 1439433258,
+   "AccountsCache::store": 0,
+   "AccountsCache::slot_cache_writer": 63545024,
+   "SlotCacheWriter::store": 1375888234,
+   "SlotCache::insert": 0,
+   "is_ancestor_zero_lamport": 0,
+   "flush_accounts_cache": 8274586574,
+   "AccountsDb::load": 2530705528
+  },
+  "inclusive_percent": {
+   "store_accounts_unfrozen": 0.5967973577789114,
+   "write_accounts_to_cache": 0.5470146069325642,
+   "cache_store_path": 0.39370036776835393,
+   "AccountsCache::store": 0.0,
+   "AccountsCache::slot_cache_writer": 0.017380242661204984,
+   "SlotCacheWriter::store": 0.37632012510714896,
+   "SlotCache::insert": 0.0,
+   "is_ancestor_zero_lamport": 0.0,
+   "flush_accounts_cache": 2.26318779228518,
+   "AccountsDb::load": 0.6921749873080996
+  },
+  "top_leaf": [
+   [
+    "_blake3_compress_in_place_avx512",
+    14.396489044266932
+   ],
+   [
+    "_blake3_hash_many_avx512",
+    8.193061077304364
+   ],
+   [
+    "__mulx_mont_384",
+    6.942405696865057
+   ],
+   [
+    "__mulx_384",
+    6.736648687498243
+   ],
+   [
+    "_RNvMs_NtNtCs7BQ23uT8V9D_14solana_runtime4bank16accounts_lt_hashNtB4_27AccountsLtHashAsyncProgress6finish",
+    5.697977515118575
+   ],
+   [
+    "[unknown]",
+    4.312860582096119
+   ],
+   [
+    "__mulx_by_1_mont_384",
+    2.995015030487132
+   ],
+   [
+    "sub_mod_384x384",
+    2.9696452660141532
+   ],
+   [
+    "_RNvXsb_NtCsgIrrxA641RM_9hashbrown3rawINtB5_8RawTableTNtCsiV8L4clddkt_14solana_address7AddressTyNtNtCs9Vc9zGzfuhH_11solana_vote12vote_account11VoteAccountEEENtNtCsiNekjdl96nZ_4core5clone5Clone5cloneCs7BQ23uT8V9D_14solana_runtime",
+    2.615948649200681
+   ],
+   [
+    "_blake3_xof_many_avx512",
+    2.2099867659655934
+   ],
+   [
+    "__subx_mod_384x384",
+    1.9324201694838214
+   ],
+   [
+    "__mulx_mont_383_nonred",
+    1.6846747921533958
+   ],
+   [
+    "__add_mod_384_a_is_loaded",
+    1.5578182830443807
+   ],
+   [
+    "_RNvMs_NtNtCsefhmGVPU1h7_19solana_vote_program10vote_state7handlerNtB4_16VoteStateHandler16serialize_padded",
+    1.131457222582784
+   ],
+   [
+    "add_mod_384x384",
+    0.9478339620738943
+   ],
+   [
+    "__sub_mod_384",
+    0.865794542218575
+   ],
+   [
+    "_RNvMsn_NtCs5SeityxpVkl_5alloc4syncINtB5_3ArcINtNtNtNtCs6dJFaLZZr4u_3std11collections4hash3map7HashMapNtCsiV8L4clddkt_14solana_address7AddressTyNtNtCs9Vc9zGzfuhH_11solana_vote12vote_account11VoteAccountEEE9drop_slowB2l_",
+    0.740885621695546
+   ],
+   [
+    "_RNvMsi_NtNtNtCs5SeityxpVkl_5alloc11collections5btree3mapINtB5_8BTreeMapyNtCsiV8L4clddkt_14solana_address7AddressE6insertCs7BQ23uT8V9D_14solana_runtime",
+    0.7163634003536883
+   ],
+   [
+    "sync_regs",
+    0.7065743768428587
+   ],
+   [
+    "__redx_tail_mont_384",
+    0.6410315517404425
+   ],
+   [
+    "_RNvMNtNtCs7BQ23uT8V9D_14solana_runtime25block_component_processor11vote_rewardNtB2_9VoteState7try_new",
+    0.5531287685849509
+   ],
+   [
+    "_RINvMs_NtNtCs7BQ23uT8V9D_14solana_runtime4bank16accounts_lt_hashNtB5_27AccountsLtHashAsyncProgress12send_chunkedINtNtNtNtCsiNekjdl96nZ_4core4iter8adapters3map3MapINtNtNtB1V_3ops5range5RangejENCNCINvMB5_NtB7_4Bank42enqueue_off_chain_accounts_lt_hash_updatesTyRSTNtCsiV8L4clddkt_14solana_address7AddressNtCscz4bYlaEtIP_14solana_account17AccountSharedDataEEEs_00EEB9_",
+    0.5456229413831334
+   ],
+   [
+    "_RINvYNtNtNtCs6dJFaLZZr4u_3std4hash6random11RandomStateNtNtCsiNekjdl96nZ_4core4hash11BuildHasher8hash_oneRNtCsiV8L4clddkt_14solana_address7AddressECs7BQ23uT8V9D_14solana_runtime",
+    0.5448693978551494
+   ],
+   [
+    "mul_382x$1",
+    0.5358524082882469
+   ],
+   [
+    "_RNvMs1_NtCs2AWJ4kUjcrh_19solana_lattice_hash5batchNtB5_11Accumulator14commit_message.llvm.7842394176594006341",
+    0.4640720619264701
+   ]
+  ],
+  "reported_accounts_stored": 3886677
+ },
+ {
+  "label": "perf-2-baseline",
+  "variant": "baseline",
+  "samples": 99555,
+  "total_period": 363543355377,
+  "replay_us": 61711161,
+  "inclusive": {
+   "store_accounts_unfrozen": 2322142060,
+   "write_accounts_to_cache": 2120594345,
+   "cache_store_path": 1868203891,
+   "AccountsCache::store": 1868203891,
+   "AccountsCache::slot_cache_writer": 0,
+   "SlotCacheWriter::store": 0,
+   "SlotCache::insert": 0,
+   "is_ancestor_zero_lamport": 0,
+   "flush_accounts_cache": 7742453361,
+   "AccountsDb::load": 2280386057
+  },
+  "inclusive_percent": {
+   "store_accounts_unfrozen": 0.6387524419451713,
+   "write_accounts_to_cache": 0.5833126403316906,
+   "cache_store_path": 0.5138875084273358,
+   "AccountsCache::store": 0.5138875084273358,
+   "AccountsCache::slot_cache_writer": 0.0,
+   "SlotCacheWriter::store": 0.0,
+   "SlotCache::insert": 0.0,
+   "is_ancestor_zero_lamport": 0.0,
+   "flush_accounts_cache": 2.129719398383986,
+   "AccountsDb::load": 0.6272666033560715
+  },
+  "top_leaf": [
+   [
+    "_blake3_compress_in_place_avx512",
+    14.389767540586893
+   ],
+   [
+    "_blake3_hash_many_avx512",
+    8.21220393563238
+   ],
+   [
+    "__mulx_mont_384",
+    7.107899354728467
+   ],
+   [
+    "__mulx_384",
+    6.6535630711544895
+   ],
+   [
+    "_RNvMs_NtNtCs7BQ23uT8V9D_14solana_runtime4bank16accounts_lt_hashNtB4_27AccountsLtHashAsyncProgress6finish",
+    5.692942750538682
+   ],
+   [
+    "[unknown]",
+    4.272113537020676
+   ],
+   [
+    "sub_mod_384x384",
+    2.96444224646165
+   ],
+   [
+    "__mulx_by_1_mont_384",
+    2.929190638612264
+   ],
+   [
+    "_RNvXsb_NtCsgIrrxA641RM_9hashbrown3rawINtB5_8RawTableTNtCsiV8L4clddkt_14solana_address7AddressTyNtNtCs9Vc9zGzfuhH_11solana_vote12vote_account11VoteAccountEEENtNtCsiNekjdl96nZ_4core5clone5Clone5cloneCs7BQ23uT8V9D_14solana_runtime",
+    2.4594713014979446
+   ],
+   [
+    "_blake3_xof_many_avx512",
+    2.2804175838677687
+   ],
+   [
+    "__subx_mod_384x384",
+    2.038777958770229
+   ],
+   [
+    "__mulx_mont_383_nonred",
+    1.7478352160805308
+   ],
+   [
+    "__add_mod_384_a_is_loaded",
+    1.6274224153717836
+   ],
+   [
+    "_RNvMs_NtNtCsefhmGVPU1h7_19solana_vote_program10vote_state7handlerNtB4_16VoteStateHandler16serialize_padded",
+    1.0665281564503328
+   ],
+   [
+    "add_mod_384x384",
+    0.9525540177756436
+   ],
+   [
+    "__sub_mod_384",
+    0.9402956641732828
+   ],
+   [
+    "sync_regs",
+    0.7460460671017921
+   ],
+   [
+    "_RNvMsn_NtCs5SeityxpVkl_5alloc4syncINtB5_3ArcINtNtNtNtCs6dJFaLZZr4u_3std11collections4hash3map7HashMapNtCsiV8L4clddkt_14solana_address7AddressTyNtNtCs9Vc9zGzfuhH_11solana_vote12vote_account11VoteAccountEEE9drop_slowB2l_",
+    0.7240074756064492
+   ],
+   [
+    "__redx_tail_mont_384",
+    0.6769457514765782
+   ],
+   [
+    "_RNvMNtNtCs7BQ23uT8V9D_14solana_runtime25block_component_processor11vote_rewardNtB2_9VoteState7try_new",
+    0.6309391633967176
+   ],
+   [
+    "_RNvMsi_NtNtNtCs5SeityxpVkl_5alloc11collections5btree3mapINtB5_8BTreeMapyNtCsiV8L4clddkt_14solana_address7AddressE6insertCs7BQ23uT8V9D_14solana_runtime",
+    0.6305424794857974
+   ],
+   [
+    "mul_382x$1",
+    0.5832286178910431
+   ],
+   [
+    "_RINvMs_NtNtCs7BQ23uT8V9D_14solana_runtime4bank16accounts_lt_hashNtB5_27AccountsLtHashAsyncProgress12send_chunkedINtNtNtNtCsiNekjdl96nZ_4core4iter8adapters3map3MapINtNtNtB1V_3ops5range5RangejENCNCINvMB5_NtB7_4Bank42enqueue_off_chain_accounts_lt_hash_updatesTyRSTNtCsiV8L4clddkt_14solana_address7AddressNtCscz4bYlaEtIP_14solana_account17AccountSharedDataEEEs_00EEB9_",
+    0.5094534906515786
+   ],
+   [
+    "_RINvYNtNtNtCs6dJFaLZZr4u_3std4hash6random11RandomStateNtNtCsiNekjdl96nZ_4core4hash11BuildHasher8hash_oneRNtCsiV8L4clddkt_14solana_address7AddressECs7BQ23uT8V9D_14solana_runtime",
+    0.48830478779046615
+   ],
+   [
+    "_RNvMs1_NtCs2AWJ4kUjcrh_19solana_lattice_hash5batchNtB5_11Accumulator14commit_message.llvm.7842394176594006341",
+    0.47291199565925823
+   ]
+  ],
+  "reported_accounts_stored": 3897625
+ },
+ {
+  "label": "perf-2-pr16636",
+  "variant": "pr16636",
+  "samples": 99379,
+  "total_period": 363590770773,
+  "replay_us": 61543640,
+  "inclusive": {
+   "store_accounts_unfrozen": 2016559288,
+   "write_accounts_to_cache": 1909104978,
+   "cache_store_path": 1385455545,
+   "AccountsCache::store": 0,
+   "AccountsCache::slot_cache_writer": 83877638,
+   "SlotCacheWriter::store": 1301577907,
+   "SlotCache::insert": 0,
+   "is_ancestor_zero_lamport": 0,
+   "flush_accounts_cache": 7878766924,
+   "AccountsDb::load": 2218157203
+  },
+  "inclusive_percent": {
+   "store_accounts_unfrozen": 0.5546233430823234,
+   "write_accounts_to_cache": 0.5250697023857924,
+   "cache_store_path": 0.3810480508222193,
+   "AccountsCache::store": 0.0,
+   "AccountsCache::slot_cache_writer": 0.023069242880306,
+   "SlotCacheWriter::store": 0.35797880794191334,
+   "SlotCache::insert": 0.0,
+   "is_ancestor_zero_lamport": 0.0,
+   "flush_accounts_cache": 2.1669325949197256,
+   "AccountsDb::load": 0.6100697215950122
+  },
+  "top_leaf": [
+   [
+    "_blake3_compress_in_place_avx512",
+    14.412402327647682
+   ],
+   [
+    "_blake3_hash_many_avx512",
+    8.32293558185311
+   ],
+   [
+    "__mulx_mont_384",
+    6.923311820177063
+   ],
+   [
+    "__mulx_384",
+    6.663591220011014
+   ],
+   [
+    "_RNvMs_NtNtCs7BQ23uT8V9D_14solana_runtime4bank16accounts_lt_hashNtB4_27AccountsLtHashAsyncProgress6finish",
+    5.7767772348416635
+   ],
+   [
+    "[unknown]",
+    4.260093381102463
+   ],
+   [
+    "sub_mod_384x384",
+    3.040401368686476
+   ],
+   [
+    "__mulx_by_1_mont_384",
+    2.936209794132865
+   ],
+   [
+    "_RNvXsb_NtCsgIrrxA641RM_9hashbrown3rawINtB5_8RawTableTNtCsiV8L4clddkt_14solana_address7AddressTyNtNtCs9Vc9zGzfuhH_11solana_vote12vote_account11VoteAccountEEENtNtCsiNekjdl96nZ_4core5clone5Clone5cloneCs7BQ23uT8V9D_14solana_runtime",
+    2.672224221022912
+   ],
+   [
+    "_blake3_xof_many_avx512",
+    2.264064813443636
+   ],
+   [
+    "__subx_mod_384x384",
+    2.071847893714303
+   ],
+   [
+    "__mulx_mont_383_nonred",
+    1.7635159826438997
+   ],
+   [
+    "__add_mod_384_a_is_loaded",
+    1.612713184807669
+   ],
+   [
+    "_RNvMs_NtNtCsefhmGVPU1h7_19solana_vote_program10vote_state7handlerNtB4_16VoteStateHandler16serialize_padded",
+    1.1203466392559196
+   ],
+   [
+    "__sub_mod_384",
+    0.9523399787179448
+   ],
+   [
+    "add_mod_384x384",
+    0.9205785237298317
+   ],
+   [
+    "_RNvMsn_NtCs5SeityxpVkl_5alloc4syncINtB5_3ArcINtNtNtNtCs6dJFaLZZr4u_3std11collections4hash3map7HashMapNtCsiV8L4clddkt_14solana_address7AddressTyNtNtCs9Vc9zGzfuhH_11solana_vote12vote_account11VoteAccountEEE9drop_slowB2l_",
+    0.7512299693947105
+   ],
+   [
+    "_RNvMsi_NtNtNtCs5SeityxpVkl_5alloc11collections5btree3mapINtB5_8BTreeMapyNtCsiV8L4clddkt_14solana_address7AddressE6insertCs7BQ23uT8V9D_14solana_runtime",
+    0.6951302984469718
+   ],
+   [
+    "sync_regs",
+    0.6882670953610003
+   ],
+   [
+    "__redx_tail_mont_384",
+    0.6394302220755506
+   ],
+   [
+    "mul_382x$1",
+    0.5922034014841102
+   ],
+   [
+    "_RINvMs_NtNtCs7BQ23uT8V9D_14solana_runtime4bank16accounts_lt_hashNtB5_27AccountsLtHashAsyncProgress12send_chunkedINtNtNtNtCsiNekjdl96nZ_4core4iter8adapters3map3MapINtNtNtB1V_3ops5range5RangejENCNCINvMB5_NtB7_4Bank42enqueue_off_chain_accounts_lt_hash_updatesTyRSTNtCsiV8L4clddkt_14solana_address7AddressNtCscz4bYlaEtIP_14solana_account17AccountSharedDataEEEs_00EEB9_",
+    0.5500864275921613
+   ],
+   [
+    "_RINvYNtNtNtCs6dJFaLZZr4u_3std4hash6random11RandomStateNtNtCsiNekjdl96nZ_4core4hash11BuildHasher8hash_oneRNtCsiV8L4clddkt_14solana_address7AddressECs7BQ23uT8V9D_14solana_runtime",
+    0.5461628390011554
+   ],
+   [
+    "__subx_mod_384",
+    0.500048983128648
+   ],
+   [
+    "_RNvMNtNtCs7BQ23uT8V9D_14solana_runtime25block_component_processor11vote_rewardNtB2_9VoteState7try_new",
+    0.4829341895194201
+   ]
+  ],
+  "reported_accounts_stored": 3907644
+ },
+ {
+  "label": "perf-3-baseline",
+  "variant": "baseline",
+  "samples": 99835,
+  "total_period": 363994487230,
+  "replay_us": 61727272,
+  "inclusive": {
+   "store_accounts_unfrozen": 2255234174,
+   "write_accounts_to_cache": 2053775734,
+   "cache_store_path": 1761004539,
+   "AccountsCache::store": 1761004539,
+   "AccountsCache::slot_cache_writer": 0,
+   "SlotCacheWriter::store": 0,
+   "SlotCache::insert": 0,
+   "is_ancestor_zero_lamport": 0,
+   "flush_accounts_cache": 8040757897,
+   "AccountsDb::load": 2371042281
+  },
+  "inclusive_percent": {
+   "store_accounts_unfrozen": 0.6195792115321153,
+   "write_accounts_to_cache": 0.5642326480352063,
+   "cache_store_path": 0.48379978290365167,
+   "AccountsCache::store": 0.48379978290365167,
+   "AccountsCache::slot_cache_writer": 0.0,
+   "SlotCacheWriter::store": 0.0,
+   "SlotCache::insert": 0.0,
+   "is_ancestor_zero_lamport": 0.0,
+   "flush_accounts_cache": 2.209032877994997,
+   "AccountsDb::load": 0.651395107393973
+  },
+  "top_leaf": [
+   [
+    "_blake3_compress_in_place_avx512",
+    14.366947247186198
+   ],
+   [
+    "_blake3_hash_many_avx512",
+    8.314522865253341
+   ],
+   [
+    "__mulx_mont_384",
+    7.014783756564422
+   ],
+   [
+    "__mulx_384",
+    6.631605862411676
+   ],
+   [
+    "_RNvMs_NtNtCs7BQ23uT8V9D_14solana_runtime4bank16accounts_lt_hashNtB4_27AccountsLtHashAsyncProgress6finish",
+    5.626497175507787
+   ],
+   [
+    "[unknown]",
+    4.116881750610462
+   ],
+   [
+    "sub_mod_384x384",
+    2.9419680675640216
+   ],
+   [
+    "__mulx_by_1_mont_384",
+    2.8947256064738505
+   ],
+   [
+    "_RNvXsb_NtCsgIrrxA641RM_9hashbrown3rawINtB5_8RawTableTNtCsiV8L4clddkt_14solana_address7AddressTyNtNtCs9Vc9zGzfuhH_11solana_vote12vote_account11VoteAccountEEENtNtCsiNekjdl96nZ_4core5clone5Clone5cloneCs7BQ23uT8V9D_14solana_runtime",
+    2.6016096793290986
+   ],
+   [
+    "_blake3_xof_many_avx512",
+    2.2194666530472005
+   ],
+   [
+    "__subx_mod_384x384",
+    1.9922286777430984
+   ],
+   [
+    "__mulx_mont_383_nonred",
+    1.6984983470624526
+   ],
+   [
+    "__add_mod_384_a_is_loaded",
+    1.6091059025569958
+   ],
+   [
+    "_RNvMs_NtNtCsefhmGVPU1h7_19solana_vote_program10vote_state7handlerNtB4_16VoteStateHandler16serialize_padded",
+    1.1246735809526838
+   ],
+   [
+    "__sub_mod_384",
+    0.9505934549535183
+   ],
+   [
+    "add_mod_384x384",
+    0.9267398340757008
+   ],
+   [
+    "_RNvMsn_NtCs5SeityxpVkl_5alloc4syncINtB5_3ArcINtNtNtNtCs6dJFaLZZr4u_3std11collections4hash3map7HashMapNtCsiV8L4clddkt_14solana_address7AddressTyNtNtCs9Vc9zGzfuhH_11solana_vote12vote_account11VoteAccountEEE9drop_slowB2l_",
+    0.737690288233215
+   ],
+   [
+    "sync_regs",
+    0.6661327473533671
+   ],
+   [
+    "__redx_tail_mont_384",
+    0.6659639898524844
+   ],
+   [
+    "_RNvMNtNtCs7BQ23uT8V9D_14solana_runtime25block_component_processor11vote_rewardNtB2_9VoteState7try_new",
+    0.6560972178930217
+   ],
+   [
+    "mul_382x$1",
+    0.6245528577369713
+   ],
+   [
+    "_RNvMsi_NtNtNtCs5SeityxpVkl_5alloc11collections5btree3mapINtB5_8BTreeMapyNtCsiV8L4clddkt_14solana_address7AddressE6insertCs7BQ23uT8V9D_14solana_runtime",
+    0.5795337935068979
+   ],
+   [
+    "_RNvMs1_NtCs2AWJ4kUjcrh_19solana_lattice_hash5batchNtB5_11Accumulator14commit_message.llvm.7842394176594006341",
+    0.5317286178504742
+   ],
+   [
+    "_RINvMs_NtNtCs7BQ23uT8V9D_14solana_runtime4bank16accounts_lt_hashNtB5_27AccountsLtHashAsyncProgress12send_chunkedINtNtNtNtCsiNekjdl96nZ_4core4iter8adapters3map3MapINtNtNtB1V_3ops5range5RangejENCNCINvMB5_NtB7_4Bank42enqueue_off_chain_accounts_lt_hash_updatesTyRSTNtCsiV8L4clddkt_14solana_address7AddressNtCscz4bYlaEtIP_14solana_account17AccountSharedDataEEEs_00EEB9_",
+    0.5152987841309841
+   ],
+   [
+    "_RINvYNtNtNtCs6dJFaLZZr4u_3std4hash6random11RandomStateNtNtCsiNekjdl96nZ_4core4hash11BuildHasher8hash_oneRNtCsiV8L4clddkt_14solana_address7AddressECs7BQ23uT8V9D_14solana_runtime",
+    0.4771261557328504
+   ]
+  ],
+  "reported_accounts_stored": 3898502
+ },
+ {
+  "label": "perf-3-pr16636",
+  "variant": "pr16636",
+  "samples": 99928,
+  "total_period": 364541634823,
+  "replay_us": 61778300,
+  "inclusive": {
+   "store_accounts_unfrozen": 2227095898,
+   "write_accounts_to_cache": 2050284225,
+   "cache_store_path": 1456282266,
+   "AccountsCache::store": 0,
+   "AccountsCache::slot_cache_writer": 75354050,
+   "SlotCacheWriter::store": 1380928216,
+   "SlotCache::insert": 0,
+   "is_ancestor_zero_lamport": 0,
+   "flush_accounts_cache": 8015425209,
+   "AccountsDb::load": 2392997664
+  },
+  "inclusive_percent": {
+   "store_accounts_unfrozen": 0.6109304631503468,
+   "write_accounts_to_cache": 0.562427999752483,
+   "cache_store_path": 0.399483111636092,
+   "AccountsCache::store": 0.0,
+   "AccountsCache::slot_cache_writer": 0.020670903623007972,
+   "SlotCacheWriter::store": 0.3788122080130841,
+   "SlotCache::insert": 0.0,
+   "is_ancestor_zero_lamport": 0.0,
+   "flush_accounts_cache": 2.1987681085843103,
+   "AccountsDb::load": 0.6564401526212222
+  },
+  "top_leaf": [
+   [
+    "_blake3_compress_in_place_avx512",
+    14.418312727850802
+   ],
+   [
+    "_blake3_hash_many_avx512",
+    8.230774096508474
+   ],
+   [
+    "__mulx_mont_384",
+    6.922845238858227
+   ],
+   [
+    "__mulx_384",
+    6.762059775138948
+   ],
+   [
+    "_RNvMs_NtNtCs7BQ23uT8V9D_14solana_runtime4bank16accounts_lt_hashNtB4_27AccountsLtHashAsyncProgress6finish",
+    5.715916508169821
+   ],
+   [
+    "[unknown]",
+    4.425071611595854
+   ],
+   [
+    "__mulx_by_1_mont_384",
+    2.9889607592533185
+   ],
+   [
+    "sub_mod_384x384",
+    2.821262854377014
+   ],
+   [
+    "_RNvXsb_NtCsgIrrxA641RM_9hashbrown3rawINtB5_8RawTableTNtCsiV8L4clddkt_14solana_address7AddressTyNtNtCs9Vc9zGzfuhH_11solana_vote12vote_account11VoteAccountEEENtNtCsiNekjdl96nZ_4core5clone5Clone5cloneCs7BQ23uT8V9D_14solana_runtime",
+    2.611227941527687
+   ],
+   [
+    "_blake3_xof_many_avx512",
+    2.3703934301484098
+   ],
+   [
+    "__subx_mod_384x384",
+    1.9529915249479788
+   ],
+   [
+    "__mulx_mont_383_nonred",
+    1.7852100595203129
+   ],
+   [
+    "__add_mod_384_a_is_loaded",
+    1.557389807273065
+   ],
+   [
+    "_RNvMs_NtNtCsefhmGVPU1h7_19solana_vote_program10vote_state7handlerNtB4_16VoteStateHandler16serialize_padded",
+    1.1210621571344739
+   ],
+   [
+    "__sub_mod_384",
+    0.9752784270379
+   ],
+   [
+    "add_mod_384x384",
+    0.8994356618804327
+   ],
+   [
+    "sync_regs",
+    0.8578165952205529
+   ],
+   [
+    "_RNvMsn_NtCs5SeityxpVkl_5alloc4syncINtB5_3ArcINtNtNtNtCs6dJFaLZZr4u_3std11collections4hash3map7HashMapNtCsiV8L4clddkt_14solana_address7AddressTyNtNtCs9Vc9zGzfuhH_11solana_vote12vote_account11VoteAccountEEE9drop_slowB2l_",
+    0.7685332890330356
+   ],
+   [
+    "_RNvMsi_NtNtNtCs5SeityxpVkl_5alloc11collections5btree3mapINtB5_8BTreeMapyNtCsiV8L4clddkt_14solana_address7AddressE6insertCs7BQ23uT8V9D_14solana_runtime",
+    0.6685499493585508
+   ],
+   [
+    "_RINvYNtNtNtCs6dJFaLZZr4u_3std4hash6random11RandomStateNtNtCsiNekjdl96nZ_4core4hash11BuildHasher8hash_oneRNtCsiV8L4clddkt_14solana_address7AddressECs7BQ23uT8V9D_14solana_runtime",
+    0.6264762163885239
+   ],
+   [
+    "__redx_tail_mont_384",
+    0.6238290164316012
+   ],
+   [
+    "mul_382x$1",
+    0.5996265296449167
+   ],
+   [
+    "_RNvMNtNtCs7BQ23uT8V9D_14solana_runtime25block_component_processor11vote_rewardNtB2_9VoteState7try_new",
+    0.5470668029368739
+   ],
+   [
+    "_RINvMs_NtNtCs7BQ23uT8V9D_14solana_runtime4bank16accounts_lt_hashNtB5_27AccountsLtHashAsyncProgress12send_chunkedINtNtNtNtCsiNekjdl96nZ_4core4iter8adapters3map3MapINtNtNtB1V_3ops5range5RangejENCNCINvMB5_NtB7_4Bank42enqueue_off_chain_accounts_lt_hash_updatesTyRSTNtCsiV8L4clddkt_14solana_address7AddressNtCscz4bYlaEtIP_14solana_account17AccountSharedDataEEEs_00EEB9_",
+    0.5102579931379188
+   ],
+   [
+    "_RNvMs1_NtCs2AWJ4kUjcrh_19solana_lattice_hash5batchNtB5_11Accumulator14commit_message.llvm.7842394176594006341",
+    0.5040039132682572
+   ]
+  ],
+  "reported_accounts_stored": 3893290
+ },
+ {
+  "label": "perf-4-baseline",
+  "variant": "baseline",
+  "samples": 99828,
+  "total_period": 363900356227,
+  "replay_us": 61576507,
+  "inclusive": {
+   "store_accounts_unfrozen": 2394349817,
+   "write_accounts_to_cache": 2197620197,
+   "cache_store_path": 1868373638,
+   "AccountsCache::store": 1868373638,
+   "AccountsCache::slot_cache_writer": 0,
+   "SlotCacheWriter::store": 0,
+   "SlotCache::insert": 0,
+   "is_ancestor_zero_lamport": 0,
+   "flush_accounts_cache": 8319773381,
+   "AccountsDb::load": 2370736862
+  },
+  "inclusive_percent": {
+   "store_accounts_unfrozen": 0.6579685279303248,
+   "write_accounts_to_cache": 0.6039071299037506,
+   "cache_store_path": 0.5134300107237361,
+   "AccountsCache::store": 0.5134300107237361,
+   "AccountsCache::slot_cache_writer": 0.0,
+   "SlotCacheWriter::store": 0.0,
+   "SlotCache::insert": 0.0,
+   "is_ancestor_zero_lamport": 0.0,
+   "flush_accounts_cache": 2.286277888612494,
+   "AccountsDb::load": 0.6514796760795533
+  },
+  "top_leaf": [
+   [
+    "_blake3_compress_in_place_avx512",
+    14.304519831667529
+   ],
+   [
+    "_blake3_hash_many_avx512",
+    8.268367033757672
+   ],
+   [
+    "__mulx_mont_384",
+    6.927376074145653
+   ],
+   [
+    "__mulx_384",
+    6.7858145372620085
+   ],
+   [
+    "_RNvMs_NtNtCs7BQ23uT8V9D_14solana_runtime4bank16accounts_lt_hashNtB4_27AccountsLtHashAsyncProgress6finish",
+    5.727182582915444
+   ],
+   [
+    "[unknown]",
+    4.1870432381482505
+   ],
+   [
+    "__mulx_by_1_mont_384",
+    2.975236071559714
+   ],
+   [
+    "sub_mod_384x384",
+    2.9030057833771883
+   ],
+   [
+    "_RNvXsb_NtCsgIrrxA641RM_9hashbrown3rawINtB5_8RawTableTNtCsiV8L4clddkt_14solana_address7AddressTyNtNtCs9Vc9zGzfuhH_11solana_vote12vote_account11VoteAccountEEENtNtCsiNekjdl96nZ_4core5clone5Clone5cloneCs7BQ23uT8V9D_14solana_runtime",
+    2.631431580415011
+   ],
+   [
+    "_blake3_xof_many_avx512",
+    2.2733950377996863
+   ],
+   [
+    "__subx_mod_384x384",
+    2.011541818726278
+   ],
+   [
+    "__mulx_mont_383_nonred",
+    1.730941383324935
+   ],
+   [
+    "__add_mod_384_a_is_loaded",
+    1.5657154304751013
+   ],
+   [
+    "_RNvMs_NtNtCsefhmGVPU1h7_19solana_vote_program10vote_state7handlerNtB4_16VoteStateHandler16serialize_padded",
+    1.08138636873036
+   ],
+   [
+    "add_mod_384x384",
+    0.9450459427016185
+   ],
+   [
+    "__sub_mod_384",
+    0.9339068730891902
+   ],
+   [
+    "sync_regs",
+    0.6941957268720494
+   ],
+   [
+    "_RNvMsn_NtCs5SeityxpVkl_5alloc4syncINtB5_3ArcINtNtNtNtCs6dJFaLZZr4u_3std11collections4hash3map7HashMapNtCsiV8L4clddkt_14solana_address7AddressTyNtNtCs9Vc9zGzfuhH_11solana_vote12vote_account11VoteAccountEEE9drop_slowB2l_",
+    0.6907122996692213
+   ],
+   [
+    "__redx_tail_mont_384",
+    0.6770246101279314
+   ],
+   [
+    "_RNvMsi_NtNtNtCs5SeityxpVkl_5alloc11collections5btree3mapINtB5_8BTreeMapyNtCsiV8L4clddkt_14solana_address7AddressE6insertCs7BQ23uT8V9D_14solana_runtime",
+    0.6486023301740526
+   ],
+   [
+    "mul_382x$1",
+    0.6123233063311502
+   ],
+   [
+    "_RNvMNtNtCs7BQ23uT8V9D_14solana_runtime25block_component_processor11vote_rewardNtB2_9VoteState7try_new",
+    0.5593453397804002
+   ],
+   [
+    "_RINvMs_NtNtCs7BQ23uT8V9D_14solana_runtime4bank16accounts_lt_hashNtB5_27AccountsLtHashAsyncProgress12send_chunkedINtNtNtNtCsiNekjdl96nZ_4core4iter8adapters3map3MapINtNtNtB1V_3ops5range5RangejENCNCINvMB5_NtB7_4Bank42enqueue_off_chain_accounts_lt_hash_updatesTyRSTNtCsiV8L4clddkt_14solana_address7AddressNtCscz4bYlaEtIP_14solana_account17AccountSharedDataEEEs_00EEB9_",
+    0.5528423348794547
+   ],
+   [
+    "_RINvYNtNtNtCs6dJFaLZZr4u_3std4hash6random11RandomStateNtNtCsiNekjdl96nZ_4core4hash11BuildHasher8hash_oneRNtCsiV8L4clddkt_14solana_address7AddressECs7BQ23uT8V9D_14solana_runtime",
+    0.4934950574436278
+   ],
+   [
+    "_RNvMs1_NtCs2AWJ4kUjcrh_19solana_lattice_hash5batchNtB5_11Accumulator14commit_message.llvm.7842394176594006341",
+    0.48829954700334505
+   ]
+  ],
+  "reported_accounts_stored": 3907646
+ },
+ {
+  "label": "perf-4-pr16636",
+  "variant": "pr16636",
+  "samples": 99630,
+  "total_period": 364406700070,
+  "replay_us": 61747707,
+  "inclusive": {
+   "store_accounts_unfrozen": 2067584192,
+   "write_accounts_to_cache": 1954638680,
+   "cache_store_path": 1386451497,
+   "AccountsCache::store": 0,
+   "AccountsCache::slot_cache_writer": 61580550,
+   "SlotCacheWriter::store": 1324870947,
+   "SlotCache::insert": 0,
+   "is_ancestor_zero_lamport": 0,
+   "flush_accounts_cache": 7834720668,
+   "AccountsDb::load": 2546721859
+  },
+  "inclusive_percent": {
+   "store_accounts_unfrozen": 0.5673836928911656,
+   "write_accounts_to_cache": 0.5363893363169578,
+   "cache_store_path": 0.38046816832228175,
+   "AccountsCache::store": 0.0,
+   "AccountsCache::slot_cache_writer": 0.01689885229557272,
+   "SlotCacheWriter::store": 0.363569316026709,
+   "SlotCache::insert": 0.0,
+   "is_ancestor_zero_lamport": 0.0,
+   "flush_accounts_cache": 2.1499935831297847,
+   "AccountsDb::load": 0.6988680116229455
+  },
+  "top_leaf": [
+   [
+    "_blake3_compress_in_place_avx512",
+    14.465433450009069
+   ],
+   [
+    "_blake3_hash_many_avx512",
+    8.201244398157094
+   ],
+   [
+    "__mulx_mont_384",
+    6.9643915449756895
+   ],
+   [
+    "__mulx_384",
+    6.649394012059993
+   ],
+   [
+    "_RNvMs_NtNtCs7BQ23uT8V9D_14solana_runtime4bank16accounts_lt_hashNtB4_27AccountsLtHashAsyncProgress6finish",
+    5.700231451839342
+   ],
+   [
+    "[unknown]",
+    4.35985795676866
+   ],
+   [
+    "__mulx_by_1_mont_384",
+    2.9682589032864155
+   ],
+   [
+    "sub_mod_384x384",
+    2.909362270222651
+   ],
+   [
+    "_RNvXsb_NtCsgIrrxA641RM_9hashbrown3rawINtB5_8RawTableTNtCsiV8L4clddkt_14solana_address7AddressTyNtNtCs9Vc9zGzfuhH_11solana_vote12vote_account11VoteAccountEEENtNtCsiNekjdl96nZ_4core5clone5Clone5cloneCs7BQ23uT8V9D_14solana_runtime",
+    2.514061143288572
+   ],
+   [
+    "_blake3_xof_many_avx512",
+    2.315139879530042
+   ],
+   [
+    "__subx_mod_384x384",
+    2.066240790181309
+   ],
+   [
+    "__mulx_mont_383_nonred",
+    1.7523115436059167
+   ],
+   [
+    "__add_mod_384_a_is_loaded",
+    1.5898657389908293
+   ],
+   [
+    "_RNvMs_NtNtCsefhmGVPU1h7_19solana_vote_program10vote_state7handlerNtB4_16VoteStateHandler16serialize_padded",
+    1.1126886034809782
+   ],
+   [
+    "add_mod_384x384",
+    0.9550655156262094
+   ],
+   [
+    "__sub_mod_384",
+    0.8938653826546806
+   ],
+   [
+    "sync_regs",
+    0.7595518184677488
+   ],
+   [
+    "_RNvMsn_NtCs5SeityxpVkl_5alloc4syncINtB5_3ArcINtNtNtNtCs6dJFaLZZr4u_3std11collections4hash3map7HashMapNtCsiV8L4clddkt_14solana_address7AddressTyNtNtCs9Vc9zGzfuhH_11solana_vote12vote_account11VoteAccountEEE9drop_slowB2l_",
+    0.7254749060574812
+   ],
+   [
+    "__redx_tail_mont_384",
+    0.6834414280861442
+   ],
+   [
+    "_RINvYNtNtNtCs6dJFaLZZr4u_3std4hash6random11RandomStateNtNtCsiNekjdl96nZ_4core4hash11BuildHasher8hash_oneRNtCsiV8L4clddkt_14solana_address7AddressECs7BQ23uT8V9D_14solana_runtime",
+    0.6063875133403225
+   ],
+   [
+    "_RINvMs_NtNtCs7BQ23uT8V9D_14solana_runtime4bank16accounts_lt_hashNtB5_27AccountsLtHashAsyncProgress12send_chunkedINtNtNtNtCsiNekjdl96nZ_4core4iter8adapters3map3MapINtNtNtB1V_3ops5range5RangejENCNCINvMB5_NtB7_4Bank42enqueue_off_chain_accounts_lt_hash_updatesTyRSTNtCsiV8L4clddkt_14solana_address7AddressNtCscz4bYlaEtIP_14solana_account17AccountSharedDataEEEs_00EEB9_",
+    0.6045171234713407
+   ],
+   [
+    "_RNvMsi_NtNtNtCs5SeityxpVkl_5alloc11collections5btree3mapINtB5_8BTreeMapyNtCsiV8L4clddkt_14solana_address7AddressE6insertCs7BQ23uT8V9D_14solana_runtime",
+    0.5839205869681473
+   ],
+   [
+    "mul_382x$1",
+    0.5778485438372857
+   ],
+   [
+    "_RNvMNtNtCs7BQ23uT8V9D_14solana_runtime25block_component_processor11vote_rewardNtB2_9VoteState7try_new",
+    0.5719108294659957
+   ],
+   [
+    "__subx_mod_384",
+    0.4759394919651154
+   ]
+  ],
+  "reported_accounts_stored": 3894161
+ }
+]

@@ -1,0 +1,1264 @@
+{
+ "meta": {
+  "variant": "pr16636",
+  "run": "pr16636-a",
+  "pid": 2408638,
+  "exe": "/opt/validator/bin/agave-validator",
+  "version": "agave-validator 5.0.0-alpha.2 (src:f691ae65; feat:b39f6a2b, client:JitoLabs)",
+  "sha256": "6187e286de8074bb739a6aef2504cac99d541c97b7af22a03dcc1e4f99344900",
+  "freq": 3999,
+  "dur": 90,
+  "gap": 150,
+  "warm": 1200,
+  "n": 10,
+  "threads": "^(solScHandle|solReplayStage)",
+  "host": "mainnet-epyc-9474f"
+ },
+ "captures": [
+  {
+   "i": 1,
+   "t0": 1797861268.7676592,
+   "t1": 1797861360.2817352,
+   "lag": [
+    0,
+    -1
+   ],
+   "threads": 24,
+   "samples": 169489,
+   "total_period": 147107871113,
+   "inclusive": {
+    "store_accounts_unfrozen": 1358633955,
+    "write_accounts_to_cache": 1083254061,
+    "cache_store_path": 723327497,
+    "SlotCache::insert": 0,
+    "AccountsCacheIndex::insert": 0,
+    "commit_transactions": 0
+   },
+   "top_leaf": [
+    [
+     "[unknown]",
+     25.983
+    ],
+    [
+     "_RINvMsh_NtCs1cTplVUz5q9_11solana_sbpf13memory_regionNtB6_13MemoryMapping18load_first_attemptyECsaTmWBaMrKWO_22solana_program_runtime",
+     9.313
+    ],
+    [
+     "_RINvMsh_NtCs1cTplVUz5q9_11solana_sbpf13memory_regionNtB6_13MemoryMapping19store_first_attemptyECsaTmWBaMrKWO_22solana_program_runtime",
+     6.758
+    ],
+    [
+     "_RINvMNtCsbv0lqVMYgvI_18solana_accounts_db24read_only_accounts_cacheNtB3_21ReadOnlyAccountsCache4loadNCINvMsa_NtB5_11accounts_dbNtB1J_10AccountsDb7do_loadFG_yRL0_NtCs5pdxPpEMVFV_14solana_address7AddressjEbEs0_0EB5_",
+     2.186
+    ],
+    [
+     "_RNvMs6_Csi9hgYiPX4IM_29solana_unified_scheduler_poolNtB5_16UsageQueueLoader4load",
+     2.023
+    ],
+    [
+     "_RINvMsh_NtCs1cTplVUz5q9_11solana_sbpf13memory_regionNtB6_13MemoryMapping18load_first_attempthECsaTmWBaMrKWO_22solana_program_runtime",
+     1.663
+    ],
+    [
+     "_RNvNtNtNtNtCsczbXizooVmZ_14solana_ed255197backend6serial3u646jacobi17is_square_vartime",
+     1.445
+    ],
+    [
+     "perf_adjust_freq_unthr_context",
+     1.199
+    ],
+    [
+     "_RINvXs2_CsdguBpxQkubC_7dashmapINtB6_7DashMapNtCs5pdxPpEMVFV_14solana_address7AddressNtNtCsbv0lqVMYgvI_18solana_accounts_db24read_only_accounts_cache25ReadOnlyAccountCacheEntryNtNtCslDCkhB1l1ma_5ahash12random_state11RandomStateEINtNtB6_1t3MapBG_B1k_B2N_E4__getBG_EB1o_",
+     1.17
+    ],
+    [
+     "_RINvMCs1ZgAmJChPyg_18agave_wake_channelNtB3_9WakeEvent9recv_withINtNtCsi9hgYiPX4IM_29solana_unified_scheduler_pool15chained_channel8ReceivedINtB13_14ChainedChannelINtNtCsgFX3jaOk65H_5alloc4sync3ArcNtCs6gGH6z6f9A_30solana_unified_scheduler_logic9TaskInnerENtNtCshGVznVBj1sJ_14solana_runtime24installed_scheduler_pool17SchedulingContextEB2B_ENCNvMs0_B13_INtB13_22ChainedChannelReceiverB2B_B45_E4recv0ECsgcBO8s16tiw_11solana_core",
+     1.034
+    ],
+    [
+     "_RINvXs2_CsdguBpxQkubC_7dashmapINtB6_7DashMapNtCs5pdxPpEMVFV_14solana_address7AddressTNtNtCsbv0lqVMYgvI_18solana_accounts_db7bank_id6BankIdmENtNtCslDCkhB1l1ma_5ahash12random_state11RandomStateEINtNtB6_1t3MapBG_B1k_B2e_E4__getBG_EB1p_.llvm.1801976090481103233",
+     0.92
+    ],
+    [
+     "__mulx_mont_384",
+     0.808
+    ],
+    [
+     "_RINvMsh_NtCs1cTplVUz5q9_11solana_sbpf13memory_regionNtB6_13MemoryMapping19store_first_attempthECsaTmWBaMrKWO_22solana_program_runtime",
+     0.769
+    ],
+    [
+     "_RNvNtCs1cnF5ckVLPE_15solana_syscalls7mem_ops7memmove.llvm.5566527787363583081",
+     0.672
+    ],
+    [
+     "_RNvMs1_NtCs3BTM885nGDo_9hashbrown3mapINtB5_7HashMapNtCs5pdxPpEMVFV_14solana_address7AddressNtCsb6FSA1zPMKu_14solana_account17AccountSharedDataNtNtCslDCkhB1l1ma_5ahash12random_state11RandomStateE6insertCsi9hgYiPX4IM_29solana_unified_scheduler_pool",
+     0.668
+    ]
+   ],
+   "comm_total": {
+    "solScHandleV": 125266926705,
+    "solReplayStage": 21840944408
+   },
+   "comm_inclusive": {
+    "solScHandleV": {
+     "store_accounts_unfrozen": 927126027,
+     "write_accounts_to_cache": 669389128,
+     "cache_store_path": 438298722
+    },
+    "solReplayStage": {
+     "store_accounts_unfrozen": 431507928,
+     "write_accounts_to_cache": 413864933,
+     "cache_store_path": 285028775
+    }
+   },
+   "accounts_stored": 741262,
+   "write_to_cache_us": 326201,
+   "slots": 427,
+   "transactions": 120229,
+   "cycles_per_account": {
+    "store_accounts_unfrozen": 1832.866051409623,
+    "write_accounts_to_cache": 1461.364620066859,
+    "cache_store_path": 975.8054466571873,
+    "SlotCache::insert": 0.0,
+    "AccountsCacheIndex::insert": 0.0,
+    "commit_transactions": 0.0
+   },
+   "write_to_cache_ns_per_account": 440.06167859677146
+  },
+  {
+   "i": 2,
+   "t0": 1797861510.5141747,
+   "t1": 1797861601.991261,
+   "lag": [
+    0,
+    0
+   ],
+   "threads": 24,
+   "samples": 210178,
+   "total_period": 185509049105,
+   "inclusive": {
+    "store_accounts_unfrozen": 1664842944,
+    "write_accounts_to_cache": 1314950850,
+    "cache_store_path": 850179038,
+    "SlotCache::insert": 0,
+    "AccountsCacheIndex::insert": 0,
+    "commit_transactions": 0
+   },
+   "top_leaf": [
+    [
+     "[unknown]",
+     26.802
+    ],
+    [
+     "_RINvMsh_NtCs1cTplVUz5q9_11solana_sbpf13memory_regionNtB6_13MemoryMapping18load_first_attemptyECsaTmWBaMrKWO_22solana_program_runtime",
+     9.714
+    ],
+    [
+     "_RINvMsh_NtCs1cTplVUz5q9_11solana_sbpf13memory_regionNtB6_13MemoryMapping19store_first_attemptyECsaTmWBaMrKWO_22solana_program_runtime",
+     7.096
+    ],
+    [
+     "_RINvMNtCsbv0lqVMYgvI_18solana_accounts_db24read_only_accounts_cacheNtB3_21ReadOnlyAccountsCache4loadNCINvMsa_NtB5_11accounts_dbNtB1J_10AccountsDb7do_loadFG_yRL0_NtCs5pdxPpEMVFV_14solana_address7AddressjEbEs0_0EB5_",
+     2.226
+    ],
+    [
+     "_RNvMs6_Csi9hgYiPX4IM_29solana_unified_scheduler_poolNtB5_16UsageQueueLoader4load",
+     1.998
+    ],
+    [
+     "_RINvMsh_NtCs1cTplVUz5q9_11solana_sbpf13memory_regionNtB6_13MemoryMapping18load_first_attempthECsaTmWBaMrKWO_22solana_program_runtime",
+     1.794
+    ],
+    [
+     "_RNvNtNtNtNtCsczbXizooVmZ_14solana_ed255197backend6serial3u646jacobi17is_square_vartime",
+     1.576
+    ],
+    [
+     "_RINvMCs1ZgAmJChPyg_18agave_wake_channelNtB3_9WakeEvent9recv_withINtNtCsi9hgYiPX4IM_29solana_unified_scheduler_pool15chained_channel8ReceivedINtB13_14ChainedChannelINtNtCsgFX3jaOk65H_5alloc4sync3ArcNtCs6gGH6z6f9A_30solana_unified_scheduler_logic9TaskInnerENtNtCshGVznVBj1sJ_14solana_runtime24installed_scheduler_pool17SchedulingContextEB2B_ENCNvMs0_B13_INtB13_22ChainedChannelReceiverB2B_B45_E4recv0ECsgcBO8s16tiw_11solana_core",
+     1.111
+    ],
+    [
+     "perf_adjust_freq_unthr_context",
+     1.1
+    ],
+    [
+     "_RINvXs2_CsdguBpxQkubC_7dashmapINtB6_7DashMapNtCs5pdxPpEMVFV_14solana_address7AddressNtNtCsbv0lqVMYgvI_18solana_accounts_db24read_only_accounts_cache25ReadOnlyAccountCacheEntryNtNtCslDCkhB1l1ma_5ahash12random_state11RandomStateEINtNtB6_1t3MapBG_B1k_B2N_E4__getBG_EB1o_",
+     1.021
+    ],
+    [
+     "_RINvXs2_CsdguBpxQkubC_7dashmapINtB6_7DashMapNtCs5pdxPpEMVFV_14solana_address7AddressTNtNtCsbv0lqVMYgvI_18solana_accounts_db7bank_id6BankIdmENtNtCslDCkhB1l1ma_5ahash12random_state11RandomStateEINtNtB6_1t3MapBG_B1k_B2e_E4__getBG_EB1p_.llvm.1801976090481103233",
+     0.903
+    ],
+    [
+     "_RNvNtCs1cnF5ckVLPE_15solana_syscalls7mem_ops7memmove.llvm.5566527787363583081",
+     0.787
+    ],
+    [
+     "_RINvMsh_NtCs1cTplVUz5q9_11solana_sbpf13memory_regionNtB6_13MemoryMapping19store_first_attempthECsaTmWBaMrKWO_22solana_program_runtime",
+     0.756
+    ],
+    [
+     "_RNvMs1_NtCs3BTM885nGDo_9hashbrown3mapINtB5_7HashMapNtCs5pdxPpEMVFV_14solana_address7AddressNtCsb6FSA1zPMKu_14solana_account17AccountSharedDataNtNtCslDCkhB1l1ma_5ahash12random_state11RandomStateE6insertCsi9hgYiPX4IM_29solana_unified_scheduler_pool",
+     0.667
+    ],
+    [
+     "_RNvMs0_NtCsa3w0Bb4MEbG_10solana_svm14account_loaderINtB5_13AccountLoaderNtNtCshGVznVBj1sJ_14solana_runtime4bank4BankE12load_accountCsi9hgYiPX4IM_29solana_unified_scheduler_pool",
+     0.664
+    ]
+   ],
+   "comm_total": {
+    "solScHandleV": 161477249653,
+    "solReplayStage": 24031799452
+   },
+   "comm_inclusive": {
+    "solScHandleV": {
+     "store_accounts_unfrozen": 1237262087,
+     "write_accounts_to_cache": 901614801,
+     "cache_store_path": 592108734
+    },
+    "solReplayStage": {
+     "store_accounts_unfrozen": 427580857,
+     "write_accounts_to_cache": 413336049,
+     "cache_store_path": 258070304
+    }
+   },
+   "accounts_stored": 879630,
+   "write_to_cache_us": 392228,
+   "slots": 413,
+   "transactions": 155877,
+   "cycles_per_account": {
+    "store_accounts_unfrozen": 1892.6627604788378,
+    "write_accounts_to_cache": 1494.8908632038472,
+    "cache_store_path": 966.5189204551914,
+    "SlotCache::insert": 0.0,
+    "AccountsCacheIndex::insert": 0.0,
+    "commit_transactions": 0.0
+   },
+   "write_to_cache_ns_per_account": 445.90111751531896
+  },
+  {
+   "i": 3,
+   "t0": 1797861752.2331665,
+   "t1": 1797861843.7111678,
+   "lag": [
+    1,
+    0
+   ],
+   "threads": 24,
+   "samples": 178610,
+   "total_period": 156807069489,
+   "inclusive": {
+    "store_accounts_unfrozen": 1467795460,
+    "write_accounts_to_cache": 1177046319,
+    "cache_store_path": 767187450,
+    "SlotCache::insert": 0,
+    "AccountsCacheIndex::insert": 0,
+    "commit_transactions": 0
+   },
+   "top_leaf": [
+    [
+     "[unknown]",
+     26.173
+    ],
+    [
+     "_RINvMsh_NtCs1cTplVUz5q9_11solana_sbpf13memory_regionNtB6_13MemoryMapping18load_first_attemptyECsaTmWBaMrKWO_22solana_program_runtime",
+     9.112
+    ],
+    [
+     "_RINvMsh_NtCs1cTplVUz5q9_11solana_sbpf13memory_regionNtB6_13MemoryMapping19store_first_attemptyECsaTmWBaMrKWO_22solana_program_runtime",
+     6.709
+    ],
+    [
+     "_RINvMNtCsbv0lqVMYgvI_18solana_accounts_db24read_only_accounts_cacheNtB3_21ReadOnlyAccountsCache4loadNCINvMsa_NtB5_11accounts_dbNtB1J_10AccountsDb7do_loadFG_yRL0_NtCs5pdxPpEMVFV_14solana_address7AddressjEbEs0_0EB5_",
+     2.033
+    ],
+    [
+     "_RNvMs6_Csi9hgYiPX4IM_29solana_unified_scheduler_poolNtB5_16UsageQueueLoader4load",
+     2.027
+    ],
+    [
+     "_RNvNtNtNtNtCsczbXizooVmZ_14solana_ed255197backend6serial3u646jacobi17is_square_vartime",
+     1.626
+    ],
+    [
+     "_RINvMsh_NtCs1cTplVUz5q9_11solana_sbpf13memory_regionNtB6_13MemoryMapping18load_first_attempthECsaTmWBaMrKWO_22solana_program_runtime",
+     1.615
+    ],
+    [
+     "_RINvXs2_CsdguBpxQkubC_7dashmapINtB6_7DashMapNtCs5pdxPpEMVFV_14solana_address7AddressNtNtCsbv0lqVMYgvI_18solana_accounts_db24read_only_accounts_cache25ReadOnlyAccountCacheEntryNtNtCslDCkhB1l1ma_5ahash12random_state11RandomStateEINtNtB6_1t3MapBG_B1k_B2N_E4__getBG_EB1o_",
+     1.24
+    ],
+    [
+     "perf_adjust_freq_unthr_context",
+     1.2
+    ],
+    [
+     "_RINvMCs1ZgAmJChPyg_18agave_wake_channelNtB3_9WakeEvent9recv_withINtNtCsi9hgYiPX4IM_29solana_unified_scheduler_pool15chained_channel8ReceivedINtB13_14ChainedChannelINtNtCsgFX3jaOk65H_5alloc4sync3ArcNtCs6gGH6z6f9A_30solana_unified_scheduler_logic9TaskInnerENtNtCshGVznVBj1sJ_14solana_runtime24installed_scheduler_pool17SchedulingContextEB2B_ENCNvMs0_B13_INtB13_22ChainedChannelReceiverB2B_B45_E4recv0ECsgcBO8s16tiw_11solana_core",
+     1.011
+    ],
+    [
+     "_RINvXs2_CsdguBpxQkubC_7dashmapINtB6_7DashMapNtCs5pdxPpEMVFV_14solana_address7AddressTNtNtCsbv0lqVMYgvI_18solana_accounts_db7bank_id6BankIdmENtNtCslDCkhB1l1ma_5ahash12random_state11RandomStateEINtNtB6_1t3MapBG_B1k_B2e_E4__getBG_EB1p_.llvm.1801976090481103233",
+     0.836
+    ],
+    [
+     "__mulx_mont_384",
+     0.797
+    ],
+    [
+     "_RINvMsh_NtCs1cTplVUz5q9_11solana_sbpf13memory_regionNtB6_13MemoryMapping19store_first_attempthECsaTmWBaMrKWO_22solana_program_runtime",
+     0.738
+    ],
+    [
+     "_RINvMs_NtNtCsbv0lqVMYgvI_18solana_accounts_db14accounts_index21in_mem_accounts_indexINtB5_18InMemAccountsIndexNtNtB9_12account_info11AccountInfoB1K_E15get_only_in_memINtNtCskADBYZwJmSU_4core6option6OptionTyNtNtB9_15account_storage21LoadedAccountAccessorEENCINvB2_18get_internal_innerB2E_NCINvMs_B7_INtB7_13AccountsIndexB1K_B1K_E17get_with_and_thenB3g_NCINvMsa_NtB9_11accounts_dbNtB5M_10AccountsDb7do_loadFG_yRL0_NtCs5pdxPpEMVFV_14solana_address7AddressjEbEs2_0E0E0EB9_",
+     0.719
+    ],
+    [
+     "_RNvNtCs1cnF5ckVLPE_15solana_syscalls7mem_ops7memmove.llvm.5566527787363583081",
+     0.705
+    ]
+   ],
+   "comm_total": {
+    "solScHandleV": 134188238488,
+    "solReplayStage": 22618831001
+   },
+   "comm_inclusive": {
+    "solReplayStage": {
+     "store_accounts_unfrozen": 409757816,
+     "write_accounts_to_cache": 397243705,
+     "cache_store_path": 253126129
+    },
+    "solScHandleV": {
+     "store_accounts_unfrozen": 1058037644,
+     "write_accounts_to_cache": 779802614,
+     "cache_store_path": 514061321
+    }
+   },
+   "accounts_stored": 820525,
+   "write_to_cache_us": 372843,
+   "slots": 421,
+   "transactions": 121754,
+   "cycles_per_account": {
+    "store_accounts_unfrozen": 1788.8491636452272,
+    "write_accounts_to_cache": 1434.5039078638677,
+    "cache_store_path": 934.9958258432101,
+    "SlotCache::insert": 0.0,
+    "AccountsCacheIndex::insert": 0.0,
+    "commit_transactions": 0.0
+   },
+   "write_to_cache_ns_per_account": 454.3956613144024
+  },
+  {
+   "i": 4,
+   "t0": 1797861993.9534478,
+   "t1": 1797862085.4413726,
+   "lag": [
+    0,
+    -1
+   ],
+   "threads": 24,
+   "samples": 187547,
+   "total_period": 167441887738,
+   "inclusive": {
+    "store_accounts_unfrozen": 1407581140,
+    "write_accounts_to_cache": 1120956006,
+    "cache_store_path": 747289088,
+    "SlotCache::insert": 0,
+    "AccountsCacheIndex::insert": 0,
+    "commit_transactions": 0
+   },
+   "top_leaf": [
+    [
+     "[unknown]",
+     27.067
+    ],
+    [
+     "_RINvMsh_NtCs1cTplVUz5q9_11solana_sbpf13memory_regionNtB6_13MemoryMapping18load_first_attemptyECsaTmWBaMrKWO_22solana_program_runtime",
+     9.326
+    ],
+    [
+     "_RINvMsh_NtCs1cTplVUz5q9_11solana_sbpf13memory_regionNtB6_13MemoryMapping19store_first_attemptyECsaTmWBaMrKWO_22solana_program_runtime",
+     6.435
+    ],
+    [
+     "_RINvMNtCsbv0lqVMYgvI_18solana_accounts_db24read_only_accounts_cacheNtB3_21ReadOnlyAccountsCache4loadNCINvMsa_NtB5_11accounts_dbNtB1J_10AccountsDb7do_loadFG_yRL0_NtCs5pdxPpEMVFV_14solana_address7AddressjEbEs0_0EB5_",
+     2.322
+    ],
+    [
+     "_RNvMs6_Csi9hgYiPX4IM_29solana_unified_scheduler_poolNtB5_16UsageQueueLoader4load",
+     2.041
+    ],
+    [
+     "_RINvMsh_NtCs1cTplVUz5q9_11solana_sbpf13memory_regionNtB6_13MemoryMapping18load_first_attempthECsaTmWBaMrKWO_22solana_program_runtime",
+     1.708
+    ],
+    [
+     "perf_adjust_freq_unthr_context",
+     1.189
+    ],
+    [
+     "_RINvXs2_CsdguBpxQkubC_7dashmapINtB6_7DashMapNtCs5pdxPpEMVFV_14solana_address7AddressNtNtCsbv0lqVMYgvI_18solana_accounts_db24read_only_accounts_cache25ReadOnlyAccountCacheEntryNtNtCslDCkhB1l1ma_5ahash12random_state11RandomStateEINtNtB6_1t3MapBG_B1k_B2N_E4__getBG_EB1o_",
+     1.182
+    ],
+    [
+     "_RNvNtNtNtNtCsczbXizooVmZ_14solana_ed255197backend6serial3u646jacobi17is_square_vartime",
+     1.074
+    ],
+    [
+     "_RINvMCs1ZgAmJChPyg_18agave_wake_channelNtB3_9WakeEvent9recv_withINtNtCsi9hgYiPX4IM_29solana_unified_scheduler_pool15chained_channel8ReceivedINtB13_14ChainedChannelINtNtCsgFX3jaOk65H_5alloc4sync3ArcNtCs6gGH6z6f9A_30solana_unified_scheduler_logic9TaskInnerENtNtCshGVznVBj1sJ_14solana_runtime24installed_scheduler_pool17SchedulingContextEB2B_ENCNvMs0_B13_INtB13_22ChainedChannelReceiverB2B_B45_E4recv0ECsgcBO8s16tiw_11solana_core",
+     0.999
+    ],
+    [
+     "_RINvXs2_CsdguBpxQkubC_7dashmapINtB6_7DashMapNtCs5pdxPpEMVFV_14solana_address7AddressTNtNtCsbv0lqVMYgvI_18solana_accounts_db7bank_id6BankIdmENtNtCslDCkhB1l1ma_5ahash12random_state11RandomStateEINtNtB6_1t3MapBG_B1k_B2e_E4__getBG_EB1p_.llvm.1801976090481103233",
+     0.915
+    ],
+    [
+     "_RINvMsh_NtCs1cTplVUz5q9_11solana_sbpf13memory_regionNtB6_13MemoryMapping19store_first_attempthECsaTmWBaMrKWO_22solana_program_runtime",
+     0.728
+    ],
+    [
+     "__mulx_mont_384",
+     0.713
+    ],
+    [
+     "_RNvNtCs1cnF5ckVLPE_15solana_syscalls7mem_ops7memmove.llvm.5566527787363583081",
+     0.685
+    ],
+    [
+     "_RNvMs0_NtCsa3w0Bb4MEbG_10solana_svm14account_loaderINtB5_13AccountLoaderNtNtCshGVznVBj1sJ_14solana_runtime4bank4BankE12load_accountCsi9hgYiPX4IM_29solana_unified_scheduler_pool",
+     0.673
+    ]
+   ],
+   "comm_total": {
+    "solScHandleV": 144381136712,
+    "solReplayStage": 23060751026
+   },
+   "comm_inclusive": {
+    "solReplayStage": {
+     "store_accounts_unfrozen": 396389662,
+     "write_accounts_to_cache": 376414844,
+     "cache_store_path": 233409374
+    },
+    "solScHandleV": {
+     "store_accounts_unfrozen": 1011191478,
+     "write_accounts_to_cache": 744541162,
+     "cache_store_path": 513879714
+    }
+   },
+   "accounts_stored": 775165,
+   "write_to_cache_us": 336199,
+   "slots": 425,
+   "transactions": 135083,
+   "cycles_per_account": {
+    "store_accounts_unfrozen": 1815.8471293208543,
+    "write_accounts_to_cache": 1446.0869698709307,
+    "cache_store_path": 964.0387375591004,
+    "SlotCache::insert": 0.0,
+    "AccountsCacheIndex::insert": 0.0,
+    "commit_transactions": 0.0
+   },
+   "write_to_cache_ns_per_account": 433.71282243135335
+  },
+  {
+   "i": 5,
+   "t0": 1797862235.660076,
+   "t1": 1797862327.1423583,
+   "lag": [
+    0,
+    0
+   ],
+   "threads": 24,
+   "samples": 209026,
+   "total_period": 186478565473,
+   "inclusive": {
+    "store_accounts_unfrozen": 1507877469,
+    "write_accounts_to_cache": 1156426628,
+    "cache_store_path": 776786973,
+    "SlotCache::insert": 0,
+    "AccountsCacheIndex::insert": 0,
+    "commit_transactions": 0
+   },
+   "top_leaf": [
+    [
+     "[unknown]",
+     26.319
+    ],
+    [
+     "_RINvMsh_NtCs1cTplVUz5q9_11solana_sbpf13memory_regionNtB6_13MemoryMapping18load_first_attemptyECsaTmWBaMrKWO_22solana_program_runtime",
+     10.142
+    ],
+    [
+     "_RINvMsh_NtCs1cTplVUz5q9_11solana_sbpf13memory_regionNtB6_13MemoryMapping19store_first_attemptyECsaTmWBaMrKWO_22solana_program_runtime",
+     7.041
+    ],
+    [
+     "_RINvMNtCsbv0lqVMYgvI_18solana_accounts_db24read_only_accounts_cacheNtB3_21ReadOnlyAccountsCache4loadNCINvMsa_NtB5_11accounts_dbNtB1J_10AccountsDb7do_loadFG_yRL0_NtCs5pdxPpEMVFV_14solana_address7AddressjEbEs0_0EB5_",
+     2.547
+    ],
+    [
+     "_RNvMs6_Csi9hgYiPX4IM_29solana_unified_scheduler_poolNtB5_16UsageQueueLoader4load",
+     2.278
+    ],
+    [
+     "_RINvMsh_NtCs1cTplVUz5q9_11solana_sbpf13memory_regionNtB6_13MemoryMapping18load_first_attempthECsaTmWBaMrKWO_22solana_program_runtime",
+     1.92
+    ],
+    [
+     "_RINvXs2_CsdguBpxQkubC_7dashmapINtB6_7DashMapNtCs5pdxPpEMVFV_14solana_address7AddressNtNtCsbv0lqVMYgvI_18solana_accounts_db24read_only_accounts_cache25ReadOnlyAccountCacheEntryNtNtCslDCkhB1l1ma_5ahash12random_state11RandomStateEINtNtB6_1t3MapBG_B1k_B2N_E4__getBG_EB1o_",
+     1.247
+    ],
+    [
+     "_RINvMCs1ZgAmJChPyg_18agave_wake_channelNtB3_9WakeEvent9recv_withINtNtCsi9hgYiPX4IM_29solana_unified_scheduler_pool15chained_channel8ReceivedINtB13_14ChainedChannelINtNtCsgFX3jaOk65H_5alloc4sync3ArcNtCs6gGH6z6f9A_30solana_unified_scheduler_logic9TaskInnerENtNtCshGVznVBj1sJ_14solana_runtime24installed_scheduler_pool17SchedulingContextEB2B_ENCNvMs0_B13_INtB13_22ChainedChannelReceiverB2B_B45_E4recv0ECsgcBO8s16tiw_11solana_core",
+     1.194
+    ],
+    [
+     "_RNvNtNtNtNtCsczbXizooVmZ_14solana_ed255197backend6serial3u646jacobi17is_square_vartime",
+     1.126
+    ],
+    [
+     "perf_adjust_freq_unthr_context",
+     1.066
+    ],
+    [
+     "_RINvXs2_CsdguBpxQkubC_7dashmapINtB6_7DashMapNtCs5pdxPpEMVFV_14solana_address7AddressTNtNtCsbv0lqVMYgvI_18solana_accounts_db7bank_id6BankIdmENtNtCslDCkhB1l1ma_5ahash12random_state11RandomStateEINtNtB6_1t3MapBG_B1k_B2e_E4__getBG_EB1p_.llvm.1801976090481103233",
+     0.922
+    ],
+    [
+     "_RINvMsh_NtCs1cTplVUz5q9_11solana_sbpf13memory_regionNtB6_13MemoryMapping19store_first_attempthECsaTmWBaMrKWO_22solana_program_runtime",
+     0.818
+    ],
+    [
+     "_RNvNtCs1cnF5ckVLPE_15solana_syscalls7mem_ops7memmove.llvm.5566527787363583081",
+     0.742
+    ],
+    [
+     "_RNvMs0_NtCsa3w0Bb4MEbG_10solana_svm14account_loaderINtB5_13AccountLoaderNtNtCshGVznVBj1sJ_14solana_runtime4bank4BankE12load_accountCsi9hgYiPX4IM_29solana_unified_scheduler_pool",
+     0.724
+    ],
+    [
+     "_RNvMs1_NtCs3BTM885nGDo_9hashbrown3mapINtB5_7HashMapNtCs5pdxPpEMVFV_14solana_address7AddressNtCsb6FSA1zPMKu_14solana_account17AccountSharedDataNtNtCslDCkhB1l1ma_5ahash12random_state11RandomStateE6insertCsi9hgYiPX4IM_29solana_unified_scheduler_pool",
+     0.713
+    ]
+   ],
+   "comm_total": {
+    "solScHandleV": 160986808962,
+    "solReplayStage": 25491756511
+   },
+   "comm_inclusive": {
+    "solScHandleV": {
+     "store_accounts_unfrozen": 1102427537,
+     "write_accounts_to_cache": 771691460,
+     "cache_store_path": 530627166
+    },
+    "solReplayStage": {
+     "store_accounts_unfrozen": 405449932,
+     "write_accounts_to_cache": 384735168,
+     "cache_store_path": 246159807
+    }
+   },
+   "accounts_stored": 836170,
+   "write_to_cache_us": 329881,
+   "slots": 425,
+   "transactions": 167467,
+   "cycles_per_account": {
+    "store_accounts_unfrozen": 1803.314480309028,
+    "write_accounts_to_cache": 1383.0042072784242,
+    "cache_store_path": 928.9821124890872,
+    "SlotCache::insert": 0.0,
+    "AccountsCacheIndex::insert": 0.0,
+    "commit_transactions": 0.0
+   },
+   "write_to_cache_ns_per_account": 394.5142734133011
+  },
+  {
+   "i": 6,
+   "t0": 1797862477.3772314,
+   "t1": 1797862568.871592,
+   "lag": [
+    0,
+    0
+   ],
+   "threads": 24,
+   "samples": 169837,
+   "total_period": 146393767704,
+   "inclusive": {
+    "store_accounts_unfrozen": 1376439573,
+    "write_accounts_to_cache": 1110331883,
+    "cache_store_path": 756234903,
+    "SlotCache::insert": 0,
+    "AccountsCacheIndex::insert": 0,
+    "commit_transactions": 0
+   },
+   "top_leaf": [
+    [
+     "[unknown]",
+     26.256
+    ],
+    [
+     "_RINvMsh_NtCs1cTplVUz5q9_11solana_sbpf13memory_regionNtB6_13MemoryMapping18load_first_attemptyECsaTmWBaMrKWO_22solana_program_runtime",
+     9.528
+    ],
+    [
+     "_RINvMsh_NtCs1cTplVUz5q9_11solana_sbpf13memory_regionNtB6_13MemoryMapping19store_first_attemptyECsaTmWBaMrKWO_22solana_program_runtime",
+     6.8
+    ],
+    [
+     "_RINvMNtCsbv0lqVMYgvI_18solana_accounts_db24read_only_accounts_cacheNtB3_21ReadOnlyAccountsCache4loadNCINvMsa_NtB5_11accounts_dbNtB1J_10AccountsDb7do_loadFG_yRL0_NtCs5pdxPpEMVFV_14solana_address7AddressjEbEs0_0EB5_",
+     2.2
+    ],
+    [
+     "_RNvMs6_Csi9hgYiPX4IM_29solana_unified_scheduler_poolNtB5_16UsageQueueLoader4load",
+     1.934
+    ],
+    [
+     "_RINvMsh_NtCs1cTplVUz5q9_11solana_sbpf13memory_regionNtB6_13MemoryMapping18load_first_attempthECsaTmWBaMrKWO_22solana_program_runtime",
+     1.78
+    ],
+    [
+     "_RNvNtNtNtNtCsczbXizooVmZ_14solana_ed255197backend6serial3u646jacobi17is_square_vartime",
+     1.353
+    ],
+    [
+     "perf_adjust_freq_unthr_context",
+     1.285
+    ],
+    [
+     "_RINvXs2_CsdguBpxQkubC_7dashmapINtB6_7DashMapNtCs5pdxPpEMVFV_14solana_address7AddressNtNtCsbv0lqVMYgvI_18solana_accounts_db24read_only_accounts_cache25ReadOnlyAccountCacheEntryNtNtCslDCkhB1l1ma_5ahash12random_state11RandomStateEINtNtB6_1t3MapBG_B1k_B2N_E4__getBG_EB1o_",
+     1.053
+    ],
+    [
+     "_RINvMCs1ZgAmJChPyg_18agave_wake_channelNtB3_9WakeEvent9recv_withINtNtCsi9hgYiPX4IM_29solana_unified_scheduler_pool15chained_channel8ReceivedINtB13_14ChainedChannelINtNtCsgFX3jaOk65H_5alloc4sync3ArcNtCs6gGH6z6f9A_30solana_unified_scheduler_logic9TaskInnerENtNtCshGVznVBj1sJ_14solana_runtime24installed_scheduler_pool17SchedulingContextEB2B_ENCNvMs0_B13_INtB13_22ChainedChannelReceiverB2B_B45_E4recv0ECsgcBO8s16tiw_11solana_core",
+     1.016
+    ],
+    [
+     "__mulx_mont_384",
+     0.869
+    ],
+    [
+     "_RINvXs2_CsdguBpxQkubC_7dashmapINtB6_7DashMapNtCs5pdxPpEMVFV_14solana_address7AddressTNtNtCsbv0lqVMYgvI_18solana_accounts_db7bank_id6BankIdmENtNtCslDCkhB1l1ma_5ahash12random_state11RandomStateEINtNtB6_1t3MapBG_B1k_B2e_E4__getBG_EB1p_.llvm.1801976090481103233",
+     0.859
+    ],
+    [
+     "_RINvMsh_NtCs1cTplVUz5q9_11solana_sbpf13memory_regionNtB6_13MemoryMapping19store_first_attempthECsaTmWBaMrKWO_22solana_program_runtime",
+     0.787
+    ],
+    [
+     "_RNvNtCs1cnF5ckVLPE_15solana_syscalls7mem_ops7memmove.llvm.5566527787363583081",
+     0.679
+    ],
+    [
+     "_RNvMs1_NtCs3BTM885nGDo_9hashbrown3mapINtB5_7HashMapNtCs5pdxPpEMVFV_14solana_address7AddressNtCsb6FSA1zPMKu_14solana_account17AccountSharedDataNtNtCslDCkhB1l1ma_5ahash12random_state11RandomStateE6insertCsi9hgYiPX4IM_29solana_unified_scheduler_pool",
+     0.614
+    ]
+   ],
+   "comm_total": {
+    "solScHandleV": 124953001643,
+    "solReplayStage": 21440766061
+   },
+   "comm_inclusive": {
+    "solScHandleV": {
+     "store_accounts_unfrozen": 933647521,
+     "write_accounts_to_cache": 684537689,
+     "cache_store_path": 467909793
+    },
+    "solReplayStage": {
+     "store_accounts_unfrozen": 442792052,
+     "write_accounts_to_cache": 425794194,
+     "cache_store_path": 288325110
+    }
+   },
+   "accounts_stored": 752846,
+   "write_to_cache_us": 333458,
+   "slots": 430,
+   "transactions": 114062,
+   "cycles_per_account": {
+    "store_accounts_unfrozen": 1828.3149183232692,
+    "write_accounts_to_cache": 1474.845961856741,
+    "cache_store_path": 1004.5014558090234,
+    "SlotCache::insert": 0.0,
+    "AccountsCacheIndex::insert": 0.0,
+    "commit_transactions": 0.0
+   },
+   "write_to_cache_ns_per_account": 442.929895357085
+  },
+  {
+   "i": 7,
+   "t0": 1797862719.1003473,
+   "t1": 1797862810.5978684,
+   "lag": [
+    -1,
+    -1
+   ],
+   "threads": 24,
+   "samples": 172817,
+   "total_period": 152330532761,
+   "inclusive": {
+    "store_accounts_unfrozen": 1380849770,
+    "write_accounts_to_cache": 1124520210,
+    "cache_store_path": 764752875,
+    "SlotCache::insert": 0,
+    "AccountsCacheIndex::insert": 0,
+    "commit_transactions": 0
+   },
+   "top_leaf": [
+    [
+     "[unknown]",
+     26.115
+    ],
+    [
+     "_RINvMsh_NtCs1cTplVUz5q9_11solana_sbpf13memory_regionNtB6_13MemoryMapping18load_first_attemptyECsaTmWBaMrKWO_22solana_program_runtime",
+     9.508
+    ],
+    [
+     "_RINvMsh_NtCs1cTplVUz5q9_11solana_sbpf13memory_regionNtB6_13MemoryMapping19store_first_attemptyECsaTmWBaMrKWO_22solana_program_runtime",
+     6.793
+    ],
+    [
+     "_RINvMNtCsbv0lqVMYgvI_18solana_accounts_db24read_only_accounts_cacheNtB3_21ReadOnlyAccountsCache4loadNCINvMsa_NtB5_11accounts_dbNtB1J_10AccountsDb7do_loadFG_yRL0_NtCs5pdxPpEMVFV_14solana_address7AddressjEbEs0_0EB5_",
+     2.464
+    ],
+    [
+     "_RNvMs6_Csi9hgYiPX4IM_29solana_unified_scheduler_poolNtB5_16UsageQueueLoader4load",
+     2.05
+    ],
+    [
+     "_RINvMsh_NtCs1cTplVUz5q9_11solana_sbpf13memory_regionNtB6_13MemoryMapping18load_first_attempthECsaTmWBaMrKWO_22solana_program_runtime",
+     1.772
+    ],
+    [
+     "_RINvXs2_CsdguBpxQkubC_7dashmapINtB6_7DashMapNtCs5pdxPpEMVFV_14solana_address7AddressNtNtCsbv0lqVMYgvI_18solana_accounts_db24read_only_accounts_cache25ReadOnlyAccountCacheEntryNtNtCslDCkhB1l1ma_5ahash12random_state11RandomStateEINtNtB6_1t3MapBG_B1k_B2N_E4__getBG_EB1o_",
+     1.279
+    ],
+    [
+     "perf_adjust_freq_unthr_context",
+     1.246
+    ],
+    [
+     "_RNvNtNtNtNtCsczbXizooVmZ_14solana_ed255197backend6serial3u646jacobi17is_square_vartime",
+     1.203
+    ],
+    [
+     "_RINvMCs1ZgAmJChPyg_18agave_wake_channelNtB3_9WakeEvent9recv_withINtNtCsi9hgYiPX4IM_29solana_unified_scheduler_pool15chained_channel8ReceivedINtB13_14ChainedChannelINtNtCsgFX3jaOk65H_5alloc4sync3ArcNtCs6gGH6z6f9A_30solana_unified_scheduler_logic9TaskInnerENtNtCshGVznVBj1sJ_14solana_runtime24installed_scheduler_pool17SchedulingContextEB2B_ENCNvMs0_B13_INtB13_22ChainedChannelReceiverB2B_B45_E4recv0ECsgcBO8s16tiw_11solana_core",
+     0.955
+    ],
+    [
+     "_RINvXs2_CsdguBpxQkubC_7dashmapINtB6_7DashMapNtCs5pdxPpEMVFV_14solana_address7AddressTNtNtCsbv0lqVMYgvI_18solana_accounts_db7bank_id6BankIdmENtNtCslDCkhB1l1ma_5ahash12random_state11RandomStateEINtNtB6_1t3MapBG_B1k_B2e_E4__getBG_EB1p_.llvm.1801976090481103233",
+     0.933
+    ],
+    [
+     "__mulx_mont_384",
+     0.779
+    ],
+    [
+     "_RINvMsh_NtCs1cTplVUz5q9_11solana_sbpf13memory_regionNtB6_13MemoryMapping19store_first_attempthECsaTmWBaMrKWO_22solana_program_runtime",
+     0.763
+    ],
+    [
+     "_RNvMs1_NtCs3BTM885nGDo_9hashbrown3mapINtB5_7HashMapNtCs5pdxPpEMVFV_14solana_address7AddressNtCsb6FSA1zPMKu_14solana_account17AccountSharedDataNtNtCslDCkhB1l1ma_5ahash12random_state11RandomStateE6insertCsi9hgYiPX4IM_29solana_unified_scheduler_pool",
+     0.697
+    ],
+    [
+     "_RNvMs0_NtCsa3w0Bb4MEbG_10solana_svm14account_loaderINtB5_13AccountLoaderNtNtCshGVznVBj1sJ_14solana_runtime4bank4BankE12load_accountCsi9hgYiPX4IM_29solana_unified_scheduler_pool",
+     0.688
+    ]
+   ],
+   "comm_total": {
+    "solScHandleV": 130428247644,
+    "solReplayStage": 21902285117
+   },
+   "comm_inclusive": {
+    "solScHandleV": {
+     "store_accounts_unfrozen": 979142591,
+     "write_accounts_to_cache": 733323768,
+     "cache_store_path": 507275899
+    },
+    "solReplayStage": {
+     "store_accounts_unfrozen": 401707179,
+     "write_accounts_to_cache": 391196442,
+     "cache_store_path": 257476976
+    }
+   },
+   "accounts_stored": 758568,
+   "write_to_cache_us": 333499,
+   "slots": 430,
+   "transactions": 114532,
+   "cycles_per_account": {
+    "store_accounts_unfrozen": 1820.3374911675683,
+    "write_accounts_to_cache": 1482.4250561584458,
+    "cache_store_path": 1008.1533560603664,
+    "SlotCache::insert": 0.0,
+    "AccountsCacheIndex::insert": 0.0,
+    "commit_transactions": 0.0
+   },
+   "write_to_cache_ns_per_account": 439.64285337636176
+  },
+  {
+   "i": 8,
+   "t0": 1797862960.8082173,
+   "t1": 1797863052.296307,
+   "lag": [
+    0,
+    0
+   ],
+   "threads": 24,
+   "samples": 173895,
+   "total_period": 151165944240,
+   "inclusive": {
+    "store_accounts_unfrozen": 1384426024,
+    "write_accounts_to_cache": 1060893649,
+    "cache_store_path": 709623190,
+    "SlotCache::insert": 0,
+    "AccountsCacheIndex::insert": 0,
+    "commit_transactions": 0
+   },
+   "top_leaf": [
+    [
+     "[unknown]",
+     26.344
+    ],
+    [
+     "_RINvMsh_NtCs1cTplVUz5q9_11solana_sbpf13memory_regionNtB6_13MemoryMapping18load_first_attemptyECsaTmWBaMrKWO_22solana_program_runtime",
+     9.043
+    ],
+    [
+     "_RINvMsh_NtCs1cTplVUz5q9_11solana_sbpf13memory_regionNtB6_13MemoryMapping19store_first_attemptyECsaTmWBaMrKWO_22solana_program_runtime",
+     6.56
+    ],
+    [
+     "_RINvMNtCsbv0lqVMYgvI_18solana_accounts_db24read_only_accounts_cacheNtB3_21ReadOnlyAccountsCache4loadNCINvMsa_NtB5_11accounts_dbNtB1J_10AccountsDb7do_loadFG_yRL0_NtCs5pdxPpEMVFV_14solana_address7AddressjEbEs0_0EB5_",
+     2.315
+    ],
+    [
+     "_RNvMs6_Csi9hgYiPX4IM_29solana_unified_scheduler_poolNtB5_16UsageQueueLoader4load",
+     1.982
+    ],
+    [
+     "_RINvMsh_NtCs1cTplVUz5q9_11solana_sbpf13memory_regionNtB6_13MemoryMapping18load_first_attempthECsaTmWBaMrKWO_22solana_program_runtime",
+     1.717
+    ],
+    [
+     "_RNvNtNtNtNtCsczbXizooVmZ_14solana_ed255197backend6serial3u646jacobi17is_square_vartime",
+     1.3
+    ],
+    [
+     "perf_adjust_freq_unthr_context",
+     1.243
+    ],
+    [
+     "_RINvXs2_CsdguBpxQkubC_7dashmapINtB6_7DashMapNtCs5pdxPpEMVFV_14solana_address7AddressNtNtCsbv0lqVMYgvI_18solana_accounts_db24read_only_accounts_cache25ReadOnlyAccountCacheEntryNtNtCslDCkhB1l1ma_5ahash12random_state11RandomStateEINtNtB6_1t3MapBG_B1k_B2N_E4__getBG_EB1o_",
+     1.242
+    ],
+    [
+     "_RINvMCs1ZgAmJChPyg_18agave_wake_channelNtB3_9WakeEvent9recv_withINtNtCsi9hgYiPX4IM_29solana_unified_scheduler_pool15chained_channel8ReceivedINtB13_14ChainedChannelINtNtCsgFX3jaOk65H_5alloc4sync3ArcNtCs6gGH6z6f9A_30solana_unified_scheduler_logic9TaskInnerENtNtCshGVznVBj1sJ_14solana_runtime24installed_scheduler_pool17SchedulingContextEB2B_ENCNvMs0_B13_INtB13_22ChainedChannelReceiverB2B_B45_E4recv0ECsgcBO8s16tiw_11solana_core",
+     1.11
+    ],
+    [
+     "_RINvXs2_CsdguBpxQkubC_7dashmapINtB6_7DashMapNtCs5pdxPpEMVFV_14solana_address7AddressTNtNtCsbv0lqVMYgvI_18solana_accounts_db7bank_id6BankIdmENtNtCslDCkhB1l1ma_5ahash12random_state11RandomStateEINtNtB6_1t3MapBG_B1k_B2e_E4__getBG_EB1p_.llvm.1801976090481103233",
+     0.915
+    ],
+    [
+     "__mulx_mont_384",
+     0.759
+    ],
+    [
+     "_RINvMsh_NtCs1cTplVUz5q9_11solana_sbpf13memory_regionNtB6_13MemoryMapping19store_first_attempthECsaTmWBaMrKWO_22solana_program_runtime",
+     0.735
+    ],
+    [
+     "_RNvMs1_NtCs3BTM885nGDo_9hashbrown3mapINtB5_7HashMapNtCs5pdxPpEMVFV_14solana_address7AddressNtCsb6FSA1zPMKu_14solana_account17AccountSharedDataNtNtCslDCkhB1l1ma_5ahash12random_state11RandomStateE6insertCsi9hgYiPX4IM_29solana_unified_scheduler_pool",
+     0.68
+    ],
+    [
+     "_RNvMs0_NtCsa3w0Bb4MEbG_10solana_svm14account_loaderINtB5_13AccountLoaderNtNtCshGVznVBj1sJ_14solana_runtime4bank4BankE12load_accountCsi9hgYiPX4IM_29solana_unified_scheduler_pool",
+     0.669
+    ]
+   ],
+   "comm_total": {
+    "solScHandleV": 129248265880,
+    "solReplayStage": 21917678360
+   },
+   "comm_inclusive": {
+    "solScHandleV": {
+     "store_accounts_unfrozen": 996651935,
+     "write_accounts_to_cache": 689237826,
+     "cache_store_path": 473890032
+    },
+    "solReplayStage": {
+     "store_accounts_unfrozen": 387774089,
+     "write_accounts_to_cache": 371655823,
+     "cache_store_path": 235733158
+    }
+   },
+   "accounts_stored": 761127,
+   "write_to_cache_us": 319289,
+   "slots": 422,
+   "transactions": 132472,
+   "cycles_per_account": {
+    "store_accounts_unfrozen": 1818.9159286163806,
+    "write_accounts_to_cache": 1393.8457694970748,
+    "cache_store_path": 932.3321732115666,
+    "SlotCache::insert": 0.0,
+    "AccountsCacheIndex::insert": 0.0,
+    "commit_transactions": 0.0
+   },
+   "write_to_cache_ns_per_account": 419.49503827876293
+  },
+  {
+   "i": 9,
+   "t0": 1797863202.5155437,
+   "t1": 1797863294.022787,
+   "lag": [
+    -1,
+    0
+   ],
+   "threads": 24,
+   "samples": 193168,
+   "total_period": 171350812918,
+   "inclusive": {
+    "store_accounts_unfrozen": 1466919572,
+    "write_accounts_to_cache": 1120007858,
+    "cache_store_path": 755034865,
+    "SlotCache::insert": 0,
+    "AccountsCacheIndex::insert": 0,
+    "commit_transactions": 0
+   },
+   "top_leaf": [
+    [
+     "[unknown]",
+     26.98
+    ],
+    [
+     "_RINvMsh_NtCs1cTplVUz5q9_11solana_sbpf13memory_regionNtB6_13MemoryMapping18load_first_attemptyECsaTmWBaMrKWO_22solana_program_runtime",
+     9.877
+    ],
+    [
+     "_RINvMsh_NtCs1cTplVUz5q9_11solana_sbpf13memory_regionNtB6_13MemoryMapping19store_first_attemptyECsaTmWBaMrKWO_22solana_program_runtime",
+     7.032
+    ],
+    [
+     "_RINvMNtCsbv0lqVMYgvI_18solana_accounts_db24read_only_accounts_cacheNtB3_21ReadOnlyAccountsCache4loadNCINvMsa_NtB5_11accounts_dbNtB1J_10AccountsDb7do_loadFG_yRL0_NtCs5pdxPpEMVFV_14solana_address7AddressjEbEs0_0EB5_",
+     2.081
+    ],
+    [
+     "_RNvMs6_Csi9hgYiPX4IM_29solana_unified_scheduler_poolNtB5_16UsageQueueLoader4load",
+     1.957
+    ],
+    [
+     "_RINvMsh_NtCs1cTplVUz5q9_11solana_sbpf13memory_regionNtB6_13MemoryMapping18load_first_attempthECsaTmWBaMrKWO_22solana_program_runtime",
+     1.768
+    ],
+    [
+     "_RNvNtNtNtNtCsczbXizooVmZ_14solana_ed255197backend6serial3u646jacobi17is_square_vartime",
+     1.213
+    ],
+    [
+     "perf_adjust_freq_unthr_context",
+     1.168
+    ],
+    [
+     "_RINvMCs1ZgAmJChPyg_18agave_wake_channelNtB3_9WakeEvent9recv_withINtNtCsi9hgYiPX4IM_29solana_unified_scheduler_pool15chained_channel8ReceivedINtB13_14ChainedChannelINtNtCsgFX3jaOk65H_5alloc4sync3ArcNtCs6gGH6z6f9A_30solana_unified_scheduler_logic9TaskInnerENtNtCshGVznVBj1sJ_14solana_runtime24installed_scheduler_pool17SchedulingContextEB2B_ENCNvMs0_B13_INtB13_22ChainedChannelReceiverB2B_B45_E4recv0ECsgcBO8s16tiw_11solana_core",
+     1.122
+    ],
+    [
+     "_RINvXs2_CsdguBpxQkubC_7dashmapINtB6_7DashMapNtCs5pdxPpEMVFV_14solana_address7AddressNtNtCsbv0lqVMYgvI_18solana_accounts_db24read_only_accounts_cache25ReadOnlyAccountCacheEntryNtNtCslDCkhB1l1ma_5ahash12random_state11RandomStateEINtNtB6_1t3MapBG_B1k_B2N_E4__getBG_EB1o_",
+     1.119
+    ],
+    [
+     "_RINvXs2_CsdguBpxQkubC_7dashmapINtB6_7DashMapNtCs5pdxPpEMVFV_14solana_address7AddressTNtNtCsbv0lqVMYgvI_18solana_accounts_db7bank_id6BankIdmENtNtCslDCkhB1l1ma_5ahash12random_state11RandomStateEINtNtB6_1t3MapBG_B1k_B2e_E4__getBG_EB1p_.llvm.1801976090481103233",
+     0.835
+    ],
+    [
+     "_RNvNtCs1cnF5ckVLPE_15solana_syscalls7mem_ops7memmove.llvm.5566527787363583081",
+     0.739
+    ],
+    [
+     "_RINvMsh_NtCs1cTplVUz5q9_11solana_sbpf13memory_regionNtB6_13MemoryMapping19store_first_attempthECsaTmWBaMrKWO_22solana_program_runtime",
+     0.738
+    ],
+    [
+     "__mulx_mont_384",
+     0.704
+    ],
+    [
+     "_RNvMs0_NtCsa3w0Bb4MEbG_10solana_svm14account_loaderINtB5_13AccountLoaderNtNtCshGVznVBj1sJ_14solana_runtime4bank4BankE12load_accountCsi9hgYiPX4IM_29solana_unified_scheduler_pool",
+     0.666
+    ]
+   ],
+   "comm_total": {
+    "solScHandleV": 148268103262,
+    "solReplayStage": 23082709656
+   },
+   "comm_inclusive": {
+    "solScHandleV": {
+     "store_accounts_unfrozen": 1068038507,
+     "write_accounts_to_cache": 736027109,
+     "cache_store_path": 501049235
+    },
+    "solReplayStage": {
+     "store_accounts_unfrozen": 398881065,
+     "write_accounts_to_cache": 383980749,
+     "cache_store_path": 253985630
+    }
+   },
+   "accounts_stored": 817173,
+   "write_to_cache_us": 341738,
+   "slots": 422,
+   "transactions": 143253,
+   "cycles_per_account": {
+    "store_accounts_unfrozen": 1795.1150759998188,
+    "write_accounts_to_cache": 1370.5884286436287,
+    "cache_store_path": 923.9596327827767,
+    "SlotCache::insert": 0.0,
+    "AccountsCacheIndex::insert": 0.0,
+    "commit_transactions": 0.0
+   },
+   "write_to_cache_ns_per_account": 418.1954127216636
+  },
+  {
+   "i": 10,
+   "t0": 1797863444.25172,
+   "t1": 1797863535.7470057,
+   "lag": [
+    0,
+    -1
+   ],
+   "threads": 24,
+   "samples": 253888,
+   "total_period": 224985003316,
+   "inclusive": {
+    "store_accounts_unfrozen": 1990973079,
+    "write_accounts_to_cache": 1532266594,
+    "cache_store_path": 1022913548,
+    "SlotCache::insert": 0,
+    "AccountsCacheIndex::insert": 0,
+    "commit_transactions": 0
+   },
+   "top_leaf": [
+    [
+     "[unknown]",
+     26.787
+    ],
+    [
+     "_RINvMsh_NtCs1cTplVUz5q9_11solana_sbpf13memory_regionNtB6_13MemoryMapping18load_first_attemptyECsaTmWBaMrKWO_22solana_program_runtime",
+     9.715
+    ],
+    [
+     "_RINvMsh_NtCs1cTplVUz5q9_11solana_sbpf13memory_regionNtB6_13MemoryMapping19store_first_attemptyECsaTmWBaMrKWO_22solana_program_runtime",
+     6.8
+    ],
+    [
+     "_RINvMNtCsbv0lqVMYgvI_18solana_accounts_db24read_only_accounts_cacheNtB3_21ReadOnlyAccountsCache4loadNCINvMsa_NtB5_11accounts_dbNtB1J_10AccountsDb7do_loadFG_yRL0_NtCs5pdxPpEMVFV_14solana_address7AddressjEbEs0_0EB5_",
+     2.325
+    ],
+    [
+     "_RNvMs6_Csi9hgYiPX4IM_29solana_unified_scheduler_poolNtB5_16UsageQueueLoader4load",
+     2.014
+    ],
+    [
+     "_RINvMsh_NtCs1cTplVUz5q9_11solana_sbpf13memory_regionNtB6_13MemoryMapping18load_first_attempthECsaTmWBaMrKWO_22solana_program_runtime",
+     1.862
+    ],
+    [
+     "_RINvMCs1ZgAmJChPyg_18agave_wake_channelNtB3_9WakeEvent9recv_withINtNtCsi9hgYiPX4IM_29solana_unified_scheduler_pool15chained_channel8ReceivedINtB13_14ChainedChannelINtNtCsgFX3jaOk65H_5alloc4sync3ArcNtCs6gGH6z6f9A_30solana_unified_scheduler_logic9TaskInnerENtNtCshGVznVBj1sJ_14solana_runtime24installed_scheduler_pool17SchedulingContextEB2B_ENCNvMs0_B13_INtB13_22ChainedChannelReceiverB2B_B45_E4recv0ECsgcBO8s16tiw_11solana_core",
+     1.353
+    ],
+    [
+     "_RINvXs2_CsdguBpxQkubC_7dashmapINtB6_7DashMapNtCs5pdxPpEMVFV_14solana_address7AddressNtNtCsbv0lqVMYgvI_18solana_accounts_db24read_only_accounts_cache25ReadOnlyAccountCacheEntryNtNtCslDCkhB1l1ma_5ahash12random_state11RandomStateEINtNtB6_1t3MapBG_B1k_B2N_E4__getBG_EB1o_",
+     1.206
+    ],
+    [
+     "_RNvNtNtNtNtCsczbXizooVmZ_14solana_ed255197backend6serial3u646jacobi17is_square_vartime",
+     1.086
+    ],
+    [
+     "perf_adjust_freq_unthr_context",
+     0.979
+    ],
+    [
+     "_RINvXs2_CsdguBpxQkubC_7dashmapINtB6_7DashMapNtCs5pdxPpEMVFV_14solana_address7AddressTNtNtCsbv0lqVMYgvI_18solana_accounts_db7bank_id6BankIdmENtNtCslDCkhB1l1ma_5ahash12random_state11RandomStateEINtNtB6_1t3MapBG_B1k_B2e_E4__getBG_EB1p_.llvm.1801976090481103233",
+     0.93
+    ],
+    [
+     "_RNvMs1_NtCs3BTM885nGDo_9hashbrown3mapINtB5_7HashMapNtCs5pdxPpEMVFV_14solana_address7AddressNtCsb6FSA1zPMKu_14solana_account17AccountSharedDataNtNtCslDCkhB1l1ma_5ahash12random_state11RandomStateE6insertCsi9hgYiPX4IM_29solana_unified_scheduler_pool",
+     0.763
+    ],
+    [
+     "_RINvMsh_NtCs1cTplVUz5q9_11solana_sbpf13memory_regionNtB6_13MemoryMapping19store_first_attempthECsaTmWBaMrKWO_22solana_program_runtime",
+     0.761
+    ],
+    [
+     "_RNvNtCs1cnF5ckVLPE_15solana_syscalls7mem_ops7memmove.llvm.5566527787363583081",
+     0.688
+    ],
+    [
+     "_RNvMs0_NtCsa3w0Bb4MEbG_10solana_svm14account_loaderINtB5_13AccountLoaderNtNtCshGVznVBj1sJ_14solana_runtime4bank4BankE12load_accountCsi9hgYiPX4IM_29solana_unified_scheduler_pool",
+     0.665
+    ]
+   ],
+   "comm_total": {
+    "solScHandleV": 196850881508,
+    "solReplayStage": 28134121808
+   },
+   "comm_inclusive": {
+    "solScHandleV": {
+     "store_accounts_unfrozen": 1557684815,
+     "write_accounts_to_cache": 1116303930,
+     "cache_store_path": 759867173
+    },
+    "solReplayStage": {
+     "store_accounts_unfrozen": 433288264,
+     "write_accounts_to_cache": 415962664,
+     "cache_store_path": 263046375
+    }
+   },
+   "accounts_stored": 1052182,
+   "write_to_cache_us": 427572,
+   "slots": 419,
+   "transactions": 233627,
+   "cycles_per_account": {
+    "store_accounts_unfrozen": 1892.2325975924318,
+    "write_accounts_to_cache": 1456.275239454771,
+    "cache_store_path": 972.1830899977381,
+    "SlotCache::insert": 0.0,
+    "AccountsCacheIndex::insert": 0.0,
+    "commit_transactions": 0.0
+   },
+   "write_to_cache_ns_per_account": 406.36695932832913
+  }
+ ],
+ "steady": {
+  "seconds": 2266.979346513748,
+  "accounts_stored": 20156503,
+  "write_to_cache_us": 8509566,
+  "write_to_cache_ns_per_account": 422.17471949375346,
+  "slots": 10476,
+  "transactions": 3491026,
+  "store_us_per_tx": 5.1790565295131,
+  "median": {
+   "replay_time": null,
+   "execute_us": 64388.5,
+   "store_us": 1571.0,
+   "load_us": 9360.5,
+   "total_transactions": 298.0,
+   "replay_total_elapsed": 199507.5,
+   "confirmation_time_us": null
+  }
+ },
+ "whole_process": {
+  "samples": 44997,
+  "total_period": 102799529089,
+  "inclusive": {
+   "store_accounts_unfrozen": 290584885,
+   "write_accounts_to_cache": 200581065,
+   "cache_store_path": 138308873,
+   "SlotCache::insert": 0,
+   "AccountsCacheIndex::insert": 0,
+   "commit_transactions": 0
+  },
+  "top_leaf": [
+   [
+    "[unknown]",
+    12.146
+   ],
+   [
+    "_RINvNtCsdyTSroxmmWt_14solana_turbine13cluster_nodes20get_retransmit_peersjNCNCNvMs2_B2_INtB2_12ClusterNodesNtNtB4_16retransmit_stage15RetransmitStageE20get_retransmit_addrs00INtNtNtNtCskADBYZwJmSU_4core4iter7sources7from_fn6FromFnNCINvMs1_NtCsivfW4khIA8a_13solana_gossip16weighted_shuffleNtB3P_15WeightedShuffle7shuffleNtNtCs3pNyDbrf9SD_11rand_chacha6chacha10ChaCha8RngE0EEB4_",
+    6.429
+   ],
+   [
+    "_RINvMsh_NtCs1cTplVUz5q9_11solana_sbpf13memory_regionNtB6_13MemoryMapping18load_first_attemptyECsaTmWBaMrKWO_22solana_program_runtime",
+    3.394
+   ],
+   [
+    "_RNvMs_NtCsivfW4khIA8a_13solana_gossip16weighted_shuffleNtB4_15WeightedShuffle6search",
+    3.004
+   ],
+   [
+    "_RINvMsh_NtCs1cTplVUz5q9_11solana_sbpf13memory_regionNtB6_13MemoryMapping19store_first_attemptyECsaTmWBaMrKWO_22solana_program_runtime",
+    2.744
+   ],
+   [
+    "_RNvXNvXsf_NtNtNtNtCsjOFc7WxtnMU_14solana_ed255197backend6vector4avx25fieldRNtB8_18FieldElement2625x4NtNtNtCskADBYZwJmSU_4core3ops5arith3Mul3mulB1a_NtB2_12___Impl_mul__9__impl_mul",
+    1.42
+   ],
+   [
+    "_RNvXNvXsf_NtNtNtNtCsczbXizooVmZ_14solana_ed255197backend6vector4avx25fieldRNtB8_18FieldElement2625x4NtNtNtCskADBYZwJmSU_4core3ops5arith3Mul3mulB1a_NtB2_12___Impl_mul__9__impl_mul",
+    1.396
+   ],
+   [
+    "_RNvMs8_NtNtNtNtCsjOFc7WxtnMU_14solana_ed255197backend6serial3u645fieldNtB5_14FieldElement515pow2k",
+    1.284
+   ],
+   [
+    "perf_adjust_freq_unthr_context",
+    1.14
+   ],
+   [
+    "_RNvNvNtCs3pNyDbrf9SD_11rand_chacha4guts11refill_wide9impl_avx2",
+    1.062
+   ],
+   [
+    "_blake3_hash_many_avx512",
+    1.023
+   ],
+   [
+    "_blake3_compress_in_place_avx512",
+    0.929
+   ],
+   [
+    "_RNvMs6_Csi9hgYiPX4IM_29solana_unified_scheduler_poolNtB5_16UsageQueueLoader4load",
+    0.746
+   ],
+   [
+    "syscall_trace_enter",
+    0.742
+   ],
+   [
+    "_copy_to_iter",
+    0.729
+   ]
+  ],
+  "comm_total": {
+   "solScHandleV": 31055950983,
+   "solRetransmit": 12950301416,
+   "solGossipConsum": 5939695681,
+   "solReplayStage": 5504671511,
+   "solTransmIO": 4861424158,
+   "solAcctsBgSvc": 4715902619,
+   "solRcvrShred": 4611566281,
+   "solReplayVer": 4482141044,
+   "solAcctsHashr": 3285277986,
+   "solWinInsert": 3182870946,
+   "solSnapshotPkgr": 2261266073,
+   "solRcvrGossip": 2216383225,
+   "solGossipListen": 2036881450,
+   "solSigVerBLS": 1709289913,
+   "rocksdb:high": 1401484207,
+   "solBamWorker": 1394015601,
+   "solGossipRun": 1375888228,
+   "solScheduleV": 1339842383,
+   "solGossipWork": 994211219,
+   "solCoWorker": 772770733,
+   "solSvrfyShred": 702300239,
+   "solStxReceive": 635220237,
+   "solBamSched": 629208399,
+   "iou-wrk-": 624978769,
+   "solShredVerifr": 530947378
+  },
+  "comm_inclusive": {
+   "solScHandleV": {
+    "store_accounts_unfrozen": 186261571,
+    "write_accounts_to_cache": 103875951,
+    "cache_store_path": 71789729
+   },
+   "solReplayStage": {
+    "store_accounts_unfrozen": 104323314,
+    "write_accounts_to_cache": 96705114,
+    "cache_store_path": 66519144
+   }
+  },
+  "comm_write_accounts_to_cache": {
+   "solScHandleV": 103875951,
+   "solReplayStage": 96705114
+  }
+ }
+}

@@ -1,0 +1,3 @@
+{"variant": "baseline", "run": "baseline-b", "pid": 2414024, "exe": "/opt/validator/bin/agave-validator", "version": "agave-validator 5.0.0-alpha.2 (src:4e860363; feat:b39f6a2b, client:JitoLabs)",
+ "sha256": "fed243c2d35295bcb6e715d073855f257f38f1095a576ff3ec99c25b002d157e", "freq": 3999, "dur": 90, "gap": 150,
+ "warm": 1200, "n": 10, "threads": "^(solScHandle|solReplayStage)", "host": "mainnet-epyc-9474f"}

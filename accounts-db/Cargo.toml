@@ -135,5 +135,9 @@ bench = false
 name = "bench_serde"
 harness = false
 
+[[bench]]
+name = "bench_write_cache"
+harness = false
+
 [lints]
 workspace = true

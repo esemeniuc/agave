@@ -1,0 +1,13 @@
+2026-12-21T11:49:55Z
+6.8.0-149-generic
+Model name:                              AMD EPYC 9474F 48-Core Processor
+BIOS Model name:                         AMD EPYC 9474F 48-Core Processor                 CPU @ 3.6GHz
+9eda506f3c0bf9fa3a3df266d41187876f818d59917bb04ff8a150e694387f0e  bin/bench-baseline
+cc39156da6a8f8f0d414dafcd6c0e256cb3c9e7ffec1bf7320f07cf5ea66a8cb  bin/bench-pr16636
+CONFIGS=rewards 1206 1 1206
+CTR_REPS=3
+EVENT_SETS=cycles:u,ex_ret_instr:u,ls_dispatch.ld_dispatch:u,ls_dispatch.store_dispatch:u,ls_stlf:u
+NICE=5
+REPS=10
+SLOTS=10000
+WARMUP=500

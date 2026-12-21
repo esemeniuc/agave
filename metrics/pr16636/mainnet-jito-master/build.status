@@ -1,0 +1,11 @@
+start 2026-12-21T12:07:40Z
+baseline done 2026-12-21T12:14:14Z
+baseline: agave-validator 5.0.0-alpha.2 (src:4e860363; feat:b39f6a2b, client:JitoLabs)
+fed243c2d35295bcb6e715d073855f257f38f1095a576ff3ec99c25b002d157e  /srv/pr16636-jito-master/bin-baseline/agave-validator
+baseline SlotCacheWriter strings: 0
+pr16636: agave-validator 5.0.0-alpha.2 (src:f691ae65; feat:b39f6a2b, client:JitoLabs)
+6187e286de8074bb739a6aef2504cac99d541c97b7af22a03dcc1e4f99344900  /srv/pr16636-jito-master/bin-pr16636/agave-validator
+pr16636 SlotCacheWriter strings: 0
+/srv/pr16636-jito-master/build-baseline.log:2
+/srv/pr16636-jito-master/build-pr16636.log:2
+all done 2026-12-21T12:19:21Z

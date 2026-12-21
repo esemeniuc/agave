@@ -1,0 +1,6 @@
+# started on Mon Dec 21 04:44:03 2026
+
+35143625807,,cpu_core/cycles/u,11402508555,100.00,,
+15156528712,,cpu_core/instructions/u,11403643241,100.00,,
+4218208660,,cpu_core/mem_inst_retired.all_loads/u,11403756612,100.00,,
+2724836115,,cpu_core/mem_inst_retired.all_stores/u,11403813952,100.00,,

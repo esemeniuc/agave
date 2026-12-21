@@ -1,0 +1,854 @@
+{
+ "baseline_fit": {
+  "wac": {
+   "a": 269670677.9820761,
+   "b": 2905.90938592553
+  },
+  "sau": {
+   "a": 361082824.7863991,
+   "b": 4334.09736685824
+  }
+ },
+ "metrics": [
+  {
+   "metric": "handler wac / baseline fit",
+   "runs": {
+    "baseline-a": {
+     "n": 10,
+     "median": 0.9886479866849058,
+     "mean": 0.9808221369674855,
+     "min": 0.8706773040477743,
+     "max": 1.0921562502396385
+    },
+    "pr16636-a": {
+     "n": 10,
+     "median": 1.13154519255247,
+     "mean": 1.138302000118641,
+     "min": 1.0203312943861473,
+     "max": 1.250732428740537
+    },
+    "baseline-b": {
+     "n": 10,
+     "median": 1.0238122412035033,
+     "mean": 1.0190263713725218,
+     "min": 0.9275860684241588,
+     "max": 1.1261531132375247
+    },
+    "pr16636-b": {
+     "n": 10,
+     "median": 1.0157038166105425,
+     "mean": 1.027076232508977,
+     "min": 0.9376427042074879,
+     "max": 1.2144704956484054
+    }
+   },
+   "baseline_mean": 0.9999242541700036,
+   "pr_mean": 1.082689116313809,
+   "change_pct": 8.277113171187667,
+   "baseline_median": 1.0112942943494052,
+   "pr_median": 1.0605267180945364,
+   "change_pct_median": 4.868258826359129,
+   "perm_p": 0.00335
+  },
+  {
+   "metric": "handler sau / baseline fit",
+   "runs": {
+    "baseline-a": {
+     "n": 10,
+     "median": 0.9774145986581528,
+     "mean": 0.9791796894696836,
+     "min": 0.9042447514613149,
+     "max": 1.0446929645641747
+    },
+    "pr16636-a": {
+     "n": 10,
+     "median": 1.0895452992166021,
+     "mean": 1.1038122404262705,
+     "min": 1.0142850424534617,
+     "max": 1.1934978111932477
+    },
+    "baseline-b": {
+     "n": 10,
+     "median": 1.0232067325620546,
+     "mean": 1.0205161876371833,
+     "min": 0.95160866048712,
+     "max": 1.1041948440349194
+    },
+    "pr16636-b": {
+     "n": 10,
+     "median": 1.0192999983620668,
+     "mean": 1.0294454839804676,
+     "min": 0.9454771886331235,
+     "max": 1.1804688823695089
+    }
+   },
+   "baseline_mean": 0.9998479385534335,
+   "pr_mean": 1.066628862203369,
+   "change_pct": 6.6791079998177905,
+   "baseline_median": 1.001937088175491,
+   "pr_median": 1.0583203767651117,
+   "change_pct_median": 5.6274280346577,
+   "perm_p": 0.0019
+  },
+  {
+   "metric": "handler wac cycles per tx",
+   "runs": {
+    "baseline-a": {
+     "n": 10,
+     "median": 5026.692494058389,
+     "mean": 4902.690728377456,
+     "min": 4127.394593086934,
+     "max": 5575.560881726919
+    },
+    "pr16636-a": {
+     "n": 10,
+     "median": 5539.674443604106,
+     "mean": 5539.948228279593,
+     "min": 4608.021042951746,
+     "max": 6404.739179000279
+    },
+    "baseline-b": {
+     "n": 10,
+     "median": 4399.98143234545,
+     "mean": 4566.449484079575,
+     "min": 4018.518736744117,
+     "max": 5263.024264590215
+    },
+    "pr16636-b": {
+     "n": 10,
+     "median": 4400.566818734056,
+     "mean": 4467.660184014685,
+     "min": 4082.643947009491,
+     "max": 5365.396129090134
+    }
+   },
+   "baseline_mean": 4734.570106228516,
+   "pr_mean": 5003.80420614714,
+   "change_pct": 5.686558523326868,
+   "baseline_median": 4578.271969502025,
+   "pr_median": 4714.392865229513,
+   "change_pct_median": 2.973193742841218,
+   "perm_p": 0.18135
+  },
+  {
+   "metric": "replay-stage wac cycles per slot",
+   "runs": {
+    "baseline-a": {
+     "n": 10,
+     "median": 883121.7777946639,
+     "mean": 880711.2748790054,
+     "min": 829317.125,
+     "max": 946841.3490566037
+    },
+    "pr16636-a": {
+     "n": 10,
+     "median": 926739.3669974445,
+     "mean": 938790.2549328736,
+     "min": 880701.0023696682,
+     "max": 1000813.6779661017
+    },
+    "baseline-b": {
+     "n": 10,
+     "median": 888097.4151585246,
+     "mean": 884054.1049593014,
+     "min": 856764.0262529833,
+     "max": 911920.1694117647
+    },
+    "pr16636-b": {
+     "n": 10,
+     "median": 936754.6148146307,
+     "mean": 928328.0150555802,
+     "min": 865426.4131455399,
+     "max": 974149.1549295775
+    }
+   },
+   "baseline_mean": 882382.6899191535,
+   "pr_mean": 933559.1349942269,
+   "change_pct": 5.799801566796647,
+   "baseline_median": 884554.0680134105,
+   "pr_median": 936754.6148146307,
+   "change_pct_median": 5.901340425515822,
+   "perm_p": 0.0
+  },
+  {
+   "metric": "combined wac cycles per stored account",
+   "runs": {
+    "baseline-a": {
+     "n": 10,
+     "median": 1382.2220322809005,
+     "mean": 1367.9847775509684,
+     "min": 1282.1835037640349,
+     "max": 1478.6087000683171
+    },
+    "pr16636-a": {
+     "n": 10,
+     "median": 1451.1811046628509,
+     "mean": 1439.7831023894591,
+     "min": 1370.5884286436287,
+     "max": 1494.8908632038472
+    },
+    "baseline-b": {
+     "n": 10,
+     "median": 1359.5098404786195,
+     "mean": 1361.198651849474,
+     "min": 1300.9054383023147,
+     "max": 1409.109396164792
+    },
+    "pr16636-b": {
+     "n": 10,
+     "median": 1413.9509677513406,
+     "mean": 1415.177161846017,
+     "min": 1340.996870045591,
+     "max": 1458.5227360114038
+    }
+   },
+   "baseline_mean": 1364.5917147002212,
+   "pr_mean": 1427.480132117738,
+   "change_pct": 4.608588542642034,
+   "baseline_median": 1369.4370398415022,
+   "pr_median": 1427.4522283064603,
+   "change_pct_median": 4.236426120887793,
+   "perm_p": 0.0002
+  },
+  {
+   "metric": "write_to_cache ns per stored account (datapoint)",
+   "runs": {
+    "baseline-a": {
+     "n": 10,
+     "median": 416.52756312682743,
+     "mean": 415.8865259230966,
+     "min": 399.81629454536113,
+     "max": 431.4608128179776
+    },
+    "pr16636-a": {
+     "n": 10,
+     "median": 436.67783790385755,
+     "mean": 429.52157123333495,
+     "min": 394.5142734133011,
+     "max": 454.3956613144024
+    },
+    "baseline-b": {
+     "n": 10,
+     "median": 409.4032617967657,
+     "mean": 408.1530607782545,
+     "min": 392.69433338742755,
+     "max": 426.10354347339614
+    },
+    "pr16636-b": {
+     "n": 10,
+     "median": 406.2141118038394,
+     "mean": 405.96352138579056,
+     "min": 389.8399169341721,
+     "max": 434.5021999989281
+    }
+   },
+   "baseline_mean": 412.0197933506755,
+   "pr_mean": 417.7425463095628,
+   "change_pct": 1.3889509803274303,
+   "baseline_median": 411.64806043571593,
+   "pr_median": 412.67928325013844,
+   "change_pct_median": 0.25051079150744116,
+   "perm_p": 0.2648
+  }
+ ],
+ "steady": {
+  "baseline-a": {
+   "variant": "baseline",
+   "seconds": 2266.9935472011566,
+   "accounts_stored": 18328583,
+   "write_to_cache_us": 7482200,
+   "write_to_cache_ns_per_account": 408.22577500944834,
+   "slots": 10466,
+   "transactions": 3265346,
+   "store_us_per_tx": 4.768552857798224,
+   "median": {
+    "replay_time": null,
+    "execute_us": 58397.5,
+    "store_us": 1405.0,
+    "load_us": 8912.0,
+    "total_transactions": 292.0,
+    "replay_total_elapsed": 199509.0,
+    "confirmation_time_us": null
+   }
+  },
+  "pr16636-a": {
+   "variant": "pr16636",
+   "seconds": 2266.979346513748,
+   "accounts_stored": 20156503,
+   "write_to_cache_us": 8509566,
+   "write_to_cache_ns_per_account": 422.17471949375346,
+   "slots": 10476,
+   "transactions": 3491026,
+   "store_us_per_tx": 5.1790565295131,
+   "median": {
+    "replay_time": null,
+    "execute_us": 64388.5,
+    "store_us": 1571.0,
+    "load_us": 9360.5,
+    "total_transactions": 298.0,
+    "replay_total_elapsed": 199507.5,
+    "confirmation_time_us": null
+   }
+  },
+  "baseline-b": {
+   "variant": "baseline",
+   "seconds": 2267.0540504455566,
+   "accounts_stored": 21365669,
+   "write_to_cache_us": 8578512,
+   "write_to_cache_ns_per_account": 401.5091687510464,
+   "slots": 10487,
+   "transactions": 4386688,
+   "store_us_per_tx": 4.494113098538123,
+   "median": {
+    "replay_time": null,
+    "execute_us": 67803,
+    "store_us": 1790,
+    "load_us": 11858,
+    "total_transactions": 395,
+    "replay_total_elapsed": 199511,
+    "confirmation_time_us": null
+   }
+  },
+  "pr16636-b": {
+   "variant": "pr16636",
+   "seconds": 2266.943655729294,
+   "accounts_stored": 23083363,
+   "write_to_cache_us": 9421485,
+   "write_to_cache_ns_per_account": 408.1504501748727,
+   "slots": 10432,
+   "transactions": 4877135,
+   "store_us_per_tx": 4.098864804849568,
+   "median": {
+    "replay_time": null,
+    "execute_us": 69870.5,
+    "store_us": 1807.0,
+    "load_us": 14283.5,
+    "total_transactions": 444.0,
+    "replay_total_elapsed": 199369.5,
+    "confirmation_time_us": null
+   }
+  }
+ },
+ "captures": [
+  {
+   "run": "baseline-a",
+   "variant": "baseline",
+   "i": 1,
+   "tx": 115193,
+   "slots": 426,
+   "accounts": 703366,
+   "wtc_us": 289656,
+   "h_wac": 568729437,
+   "h_sau": 810781060,
+   "r_wac": 358383015,
+   "r_sau": 382768158
+  },
+  {
+   "run": "baseline-a",
+   "variant": "baseline",
+   "i": 2,
+   "tx": 122623,
+   "slots": 423,
+   "accounts": 718707,
+   "wtc_us": 302635,
+   "h_wac": 683692002,
+   "h_sau": 932433232,
+   "r_wac": 378994421,
+   "r_sau": 402998382
+  },
+  {
+   "run": "baseline-a",
+   "variant": "baseline",
+   "i": 3,
+   "tx": 102906,
+   "slots": 424,
+   "accounts": 680669,
+   "wtc_us": 293682,
+   "h_wac": 549311748,
+   "h_sau": 785189640,
+   "r_wac": 401460732,
+   "r_sau": 419366910
+  },
+  {
+   "run": "baseline-a",
+   "variant": "baseline",
+   "i": 4,
+   "tx": 129071,
+   "slots": 422,
+   "accounts": 750330,
+   "wtc_us": 319783,
+   "h_wac": 660352729,
+   "h_sau": 936164455,
+   "r_wac": 385107530,
+   "r_sau": 416406487
+  },
+  {
+   "run": "baseline-a",
+   "variant": "baseline",
+   "i": 5,
+   "tx": 177699,
+   "slots": 414,
+   "accounts": 853155,
+   "wtc_us": 343136,
+   "h_wac": 795007807,
+   "h_sau": 1110841117,
+   "r_wac": 374761647,
+   "r_sau": 400328854
+  },
+  {
+   "run": "baseline-a",
+   "variant": "baseline",
+   "i": 6,
+   "tx": 146997,
+   "slots": 423,
+   "accounts": 749545,
+   "wtc_us": 309852,
+   "h_wac": 606714623,
+   "h_sau": 907791347,
+   "r_wac": 371607848,
+   "r_sau": 402107132
+  },
+  {
+   "run": "baseline-a",
+   "variant": "baseline",
+   "i": 7,
+   "tx": 127032,
+   "slots": 428,
+   "accounts": 716996,
+   "wtc_us": 295031,
+   "h_wac": 561639326,
+   "h_sau": 824356429,
+   "r_wac": 365416233,
+   "r_sau": 395561842
+  },
+  {
+   "run": "baseline-a",
+   "variant": "baseline",
+   "i": 8,
+   "tx": 120703,
+   "slots": 416,
+   "accounts": 707106,
+   "wtc_us": 296750,
+   "h_wac": 643258989,
+   "h_sau": 915490061,
+   "r_wac": 356051670,
+   "r_sau": 375894902
+  },
+  {
+   "run": "baseline-a",
+   "variant": "baseline",
+   "i": 9,
+   "tx": 145812,
+   "slots": 424,
+   "accounts": 778420,
+   "wtc_us": 311225,
+   "h_wac": 646446822,
+   "h_sau": 944794976,
+   "r_wac": 351630461,
+   "r_sau": 381070580
+  },
+  {
+   "run": "baseline-a",
+   "variant": "baseline",
+   "i": 10,
+   "tx": 128679,
+   "slots": 420,
+   "accounts": 736284,
+   "wtc_us": 310541,
+   "h_wac": 678746918,
+   "h_sau": 948546670,
+   "r_wac": 372849962,
+   "r_sau": 403624923
+  },
+  {
+   "run": "pr16636-a",
+   "variant": "pr16636",
+   "i": 1,
+   "tx": 120229,
+   "slots": 427,
+   "accounts": 741262,
+   "wtc_us": 326201,
+   "h_wac": 669389128,
+   "h_sau": 927126027,
+   "r_wac": 413864933,
+   "r_sau": 431507928
+  },
+  {
+   "run": "pr16636-a",
+   "variant": "pr16636",
+   "i": 2,
+   "tx": 155877,
+   "slots": 413,
+   "accounts": 879630,
+   "wtc_us": 392228,
+   "h_wac": 901614801,
+   "h_sau": 1237262087,
+   "r_wac": 413336049,
+   "r_sau": 427580857
+  },
+  {
+   "run": "pr16636-a",
+   "variant": "pr16636",
+   "i": 3,
+   "tx": 121754,
+   "slots": 421,
+   "accounts": 820525,
+   "wtc_us": 372843,
+   "h_wac": 779802614,
+   "h_sau": 1058037644,
+   "r_wac": 397243705,
+   "r_sau": 409757816
+  },
+  {
+   "run": "pr16636-a",
+   "variant": "pr16636",
+   "i": 4,
+   "tx": 135083,
+   "slots": 425,
+   "accounts": 775165,
+   "wtc_us": 336199,
+   "h_wac": 744541162,
+   "h_sau": 1011191478,
+   "r_wac": 376414844,
+   "r_sau": 396389662
+  },
+  {
+   "run": "pr16636-a",
+   "variant": "pr16636",
+   "i": 5,
+   "tx": 167467,
+   "slots": 425,
+   "accounts": 836170,
+   "wtc_us": 329881,
+   "h_wac": 771691460,
+   "h_sau": 1102427537,
+   "r_wac": 384735168,
+   "r_sau": 405449932
+  },
+  {
+   "run": "pr16636-a",
+   "variant": "pr16636",
+   "i": 6,
+   "tx": 114062,
+   "slots": 430,
+   "accounts": 752846,
+   "wtc_us": 333458,
+   "h_wac": 684537689,
+   "h_sau": 933647521,
+   "r_wac": 425794194,
+   "r_sau": 442792052
+  },
+  {
+   "run": "pr16636-a",
+   "variant": "pr16636",
+   "i": 7,
+   "tx": 114532,
+   "slots": 430,
+   "accounts": 758568,
+   "wtc_us": 333499,
+   "h_wac": 733323768,
+   "h_sau": 979142591,
+   "r_wac": 391196442,
+   "r_sau": 401707179
+  },
+  {
+   "run": "pr16636-a",
+   "variant": "pr16636",
+   "i": 8,
+   "tx": 132472,
+   "slots": 422,
+   "accounts": 761127,
+   "wtc_us": 319289,
+   "h_wac": 689237826,
+   "h_sau": 996651935,
+   "r_wac": 371655823,
+   "r_sau": 387774089
+  },
+  {
+   "run": "pr16636-a",
+   "variant": "pr16636",
+   "i": 9,
+   "tx": 143253,
+   "slots": 422,
+   "accounts": 817173,
+   "wtc_us": 341738,
+   "h_wac": 736027109,
+   "h_sau": 1068038507,
+   "r_wac": 383980749,
+   "r_sau": 398881065
+  },
+  {
+   "run": "pr16636-a",
+   "variant": "pr16636",
+   "i": 10,
+   "tx": 233627,
+   "slots": 419,
+   "accounts": 1052182,
+   "wtc_us": 427572,
+   "h_wac": 1116303930,
+   "h_sau": 1557684815,
+   "r_wac": 415962664,
+   "r_sau": 433288264
+  },
+  {
+   "run": "baseline-b",
+   "variant": "baseline",
+   "i": 1,
+   "tx": 211990,
+   "slots": 430,
+   "accounts": 944779,
+   "wtc_us": 372431,
+   "h_wac": 921043610,
+   "h_sau": 1295855177,
+   "r_wac": 386893259,
+   "r_sau": 404863484
+  },
+  {
+   "run": "baseline-b",
+   "variant": "baseline",
+   "i": 2,
+   "tx": 152568,
+   "slots": 419,
+   "accounts": 835649,
+   "wtc_us": 356073,
+   "h_wac": 802969086,
+   "h_sau": 1128848635,
+   "r_wac": 369294085,
+   "r_sau": 391177364
+  },
+  {
+   "run": "baseline-b",
+   "variant": "baseline",
+   "i": 3,
+   "tx": 191346,
+   "slots": 421,
+   "accounts": 881179,
+   "wtc_us": 346034,
+   "h_wac": 802016960,
+   "h_sau": 1132790210,
+   "r_wac": 366695315,
+   "r_sau": 384665961
+  },
+  {
+   "run": "baseline-b",
+   "variant": "baseline",
+   "i": 4,
+   "tx": 167277,
+   "slots": 423,
+   "accounts": 849738,
+   "wtc_us": 353589,
+   "h_wac": 783298394,
+   "h_sau": 1122919875,
+   "r_wac": 378942618,
+   "r_sau": 400167520
+  },
+  {
+   "run": "baseline-b",
+   "variant": "baseline",
+   "i": 5,
+   "tx": 189067,
+   "slots": 422,
+   "accounts": 865932,
+   "wtc_us": 352427,
+   "h_wac": 759769282,
+   "h_sau": 1132945332,
+   "r_wac": 366726366,
+   "r_sau": 393628132
+  },
+  {
+   "run": "baseline-b",
+   "variant": "baseline",
+   "i": 6,
+   "tx": 181726,
+   "slots": 425,
+   "accounts": 847516,
+   "wtc_us": 346826,
+   "h_wac": 806676687,
+   "h_sau": 1203298817,
+   "r_wac": 387566072,
+   "r_sau": 408342312
+  },
+  {
+   "run": "baseline-b",
+   "variant": "baseline",
+   "i": 7,
+   "tx": 162571,
+   "slots": 422,
+   "accounts": 804131,
+   "wtc_us": 329356,
+   "h_wac": 708970591,
+   "h_sau": 1028455010,
+   "r_wac": 377616023,
+   "r_sau": 401606538
+  },
+  {
+   "run": "baseline-b",
+   "variant": "baseline",
+   "i": 8,
+   "tx": 188774,
+   "slots": 426,
+   "accounts": 898416,
+   "wtc_us": 360707,
+   "h_wac": 801378480,
+   "h_sau": 1169086150,
+   "r_wac": 384379223,
+   "r_sau": 412309361
+  },
+  {
+   "run": "baseline-b",
+   "variant": "baseline",
+   "i": 9,
+   "tx": 149233,
+   "slots": 419,
+   "accounts": 836693,
+   "wtc_us": 347329,
+   "h_wac": 766276958,
+   "h_sau": 1066972497,
+   "r_wac": 358984127,
+   "r_sau": 384585578
+  },
+  {
+   "run": "baseline-b",
+   "variant": "baseline",
+   "i": 10,
+   "tx": 147713,
+   "slots": 414,
+   "accounts": 776904,
+   "wtc_us": 318536,
+   "h_wac": 736231804,
+   "h_sau": 1082012969,
+   "r_wac": 355102748,
+   "r_sau": 379534157
+  },
+  {
+   "run": "pr16636-b",
+   "variant": "pr16636",
+   "i": 1,
+   "tx": 176738,
+   "slots": 426,
+   "accounts": 847650,
+   "wtc_us": 346677,
+   "h_wac": 784267097,
+   "h_sau": 1117088364,
+   "r_wac": 401846310,
+   "r_sau": 418164965
+  },
+  {
+   "run": "pr16636-b",
+   "variant": "pr16636",
+   "i": 2,
+   "tx": 169691,
+   "slots": 425,
+   "accounts": 809209,
+   "wtc_us": 332821,
+   "h_wac": 789171696,
+   "h_sau": 1128567143,
+   "r_wac": 389409720,
+   "r_sau": 407386892
+  },
+  {
+   "run": "pr16636-b",
+   "variant": "pr16636",
+   "i": 3,
+   "tx": 171469,
+   "slots": 426,
+   "accounts": 819282,
+   "wtc_us": 332990,
+   "h_wac": 788529851,
+   "h_sau": 1125788168,
+   "r_wac": 368671652,
+   "r_sau": 383211578
+  },
+  {
+   "run": "pr16636-b",
+   "variant": "pr16636",
+   "i": 4,
+   "tx": 194181,
+   "slots": 423,
+   "accounts": 853052,
+   "wtc_us": 346328,
+   "h_wac": 847343289,
+   "h_sau": 1253774662,
+   "r_wac": 396852448,
+   "r_sau": 410863766
+  },
+  {
+   "run": "pr16636-b",
+   "variant": "pr16636",
+   "i": 5,
+   "tx": 211887,
+   "slots": 426,
+   "accounts": 904343,
+   "wtc_us": 352549,
+   "h_wac": 865059178,
+   "h_sau": 1274496528,
+   "r_wac": 414987540,
+   "r_sau": 425189755
+  },
+  {
+   "run": "pr16636-b",
+   "variant": "pr16636",
+   "i": 6,
+   "tx": 202880,
+   "slots": 413,
+   "accounts": 867063,
+   "wtc_us": 343639,
+   "h_wac": 841464673,
+   "h_sau": 1242314913,
+   "r_wac": 390112088,
+   "r_sau": 402496189
+  },
+  {
+   "run": "pr16636-b",
+   "variant": "pr16636",
+   "i": 7,
+   "tx": 204870,
+   "slots": 407,
+   "accounts": 912125,
+   "wtc_us": 361881,
+   "h_wac": 878272744,
+   "h_sau": 1272855019,
+   "r_wac": 385202934,
+   "r_sau": 399490803
+  },
+  {
+   "run": "pr16636-b",
+   "variant": "pr16636",
+   "i": 8,
+   "tx": 192759,
+   "slots": 418,
+   "accounts": 903219,
+   "wtc_us": 373993,
+   "h_wac": 886383074,
+   "h_sau": 1279533428,
+   "r_wac": 385516775,
+   "r_sau": 393877998
+  },
+  {
+   "run": "pr16636-b",
+   "variant": "pr16636",
+   "i": 9,
+   "tx": 178012,
+   "slots": 421,
+   "accounts": 831961,
+   "wtc_us": 328999,
+   "h_wac": 737884883,
+   "h_sau": 1070851402,
+   "r_wac": 377772214,
+   "r_sau": 388448896
+  },
+  {
+   "run": "pr16636-b",
+   "variant": "pr16636",
+   "i": 10,
+   "tx": 178356,
+   "slots": 428,
+   "accounts": 932955,
+   "wtc_us": 405371,
+   "h_wac": 956950592,
+   "h_sau": 1338763969,
+   "r_wac": 400318575,
+   "r_sau": 413471389
+  }
+ ]
+}

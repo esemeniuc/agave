@@ -1,0 +1,18 @@
+# EPYC 9354P (results/epyc-9354p): testnet validator running on CPUs 0,2-31
+export CONFIGS=$'rewards 1206 1 1206\ncommit 2 1 1200\ncommit 2 4 1200\ncommit 2 8 1200'
+export CPUS_1=28 CPUS_4=24,26,28,30 CPUS_8=24-31 NICE=5 REPS=10 CTR_REPS=3 SLOTS=10000 WARMUP=500
+export EVENT_SETS=$'cycles:u,ex_ret_instr:u,ls_dispatch.ld_dispatch:u,ls_dispatch.store_dispatch:u,ls_stlf:u\ncycles:u,ls_bad_status2.stli_other:u,ls_mab_alloc.load_store_allocations:u,ls_any_fills_from_sys.all:u'
+bash run-bench.sh bin results/<machine>   # as root where perf_event_paranoid > 2
+
+# EPYC 9474F (results/epyc-9474f): mainnet validator running on CPUs 0,2-95
+export CONFIGS=$'rewards 1206 1 1206\ncommit 2 1 1200\ncommit 2 4 1200\ncommit 2 8 1200'
+export CPUS_1=44 CPUS_4=40,42,44,46 CPUS_8=40-47 NICE=5 REPS=10 CTR_REPS=3 SLOTS=10000 WARMUP=500
+export EVENT_SETS=$'cycles:u,ex_ret_instr:u,ls_dispatch.ld_dispatch:u,ls_dispatch.store_dispatch:u,ls_stlf:u\ncycles:u,ls_bad_status2.stli_other:u,ls_mab_alloc.load_store_allocations:u,ls_any_fills_from_sys.all:u'
+bash run-bench.sh bin results/<machine>   # as root where perf_event_paranoid > 2
+
+# Core Ultra 7 155H (results/core-ultra-7-155h): CPUs 1,3,6,8 are four different P-cores
+export CONFIGS=$'rewards 1206 1 1206\ncommit 2 1 1200\ncommit 2 4 1200'
+export CPUS_1=3 CPUS_4=1,3,6,8 NICE=0 REPS=10 CTR_REPS=3 SLOTS=10000 WARMUP=500
+export EVENT_SETS=$'cpu_core/cycles/u,cpu_core/instructions/u,cpu_core/mem_inst_retired.all_loads/u,cpu_core/mem_inst_retired.all_stores/u\ncpu_core/cycles/u,cpu_core/mem_inst_retired.lock_loads/u,cpu_core/ld_blocks.store_forward/u,cpu_core/mem_load_retired.l1_miss/u'
+bash run-bench.sh bin results/<machine>   # as root where perf_event_paranoid > 2
+

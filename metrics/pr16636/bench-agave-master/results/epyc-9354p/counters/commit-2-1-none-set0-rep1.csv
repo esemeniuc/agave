@@ -1,0 +1,7 @@
+# started on Mon Dec 21 11:49:22 2026
+
+6737579,,cycles:u,74455208,100.00,,
+4780286,,ex_ret_instr:u,74445990,100.00,,
+1776758,,ls_dispatch.ld_dispatch:u,74416829,100.00,,
+918898,,ls_dispatch.store_dispatch:u,74413809,100.00,,
+230795,,ls_stlf:u,74406297,100.00,,

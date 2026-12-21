@@ -1,0 +1,370 @@
+{
+ "dir": "results/core-ultra-7-155h",
+ "timing": [
+  {
+   "config": [
+    "commit",
+    2,
+    1
+   ],
+   "harness_ns": 0.012,
+   "baseline": [
+    168.566,
+    169.952,
+    167.492,
+    166.245,
+    168.086,
+    166.269,
+    170.618,
+    179.162,
+    165.014,
+    166.442
+   ],
+   "pr16636": [
+    162.731,
+    161.887,
+    162.04,
+    159.44,
+    160.811,
+    160.236,
+    160.021,
+    187.223,
+    164.568,
+    162.805
+   ],
+   "baseline_med_net": 167.777,
+   "pr_med_net": 161.9515,
+   "change_pct": -3.472168414025747,
+   "paired_median_diff": -5.934000000000012,
+   "p": 0.13095
+  },
+  {
+   "config": [
+    "commit",
+    2,
+    4
+   ],
+   "harness_ns": 6.922,
+   "baseline": [
+    343.372,
+    341.48,
+    330.082,
+    328.019,
+    331.294,
+    330.161,
+    329.014,
+    338.041,
+    349.59,
+    335.427
+   ],
+   "pr16636": [
+    290.593,
+    296.455,
+    289.61,
+    282.904,
+    289.347,
+    282.091,
+    290.45,
+    339.98,
+    301.348,
+    301.589
+   ],
+   "baseline_med_net": 326.4385,
+   "pr_med_net": 283.5995,
+   "change_pct": -13.123145707384392,
+   "paired_median_diff": -43.48600000000002,
+   "p": 0.0001
+  },
+  {
+   "config": [
+    "rewards",
+    1206,
+    1
+   ],
+   "harness_ns": 0.012,
+   "baseline": [
+    112.207,
+    109.981,
+    111.6,
+    109.706,
+    110.77,
+    110.317,
+    109.622,
+    123.138,
+    110.046,
+    122.692
+   ],
+   "pr16636": [
+    97.165,
+    96.643,
+    96.655,
+    98.995,
+    97.266,
+    97.202,
+    98.275,
+    113.36,
+    103.128,
+    107.442
+   ],
+   "baseline_med_net": 110.5315,
+   "pr_med_net": 97.7585,
+   "change_pct": -11.55598177894989,
+   "paired_median_diff": -13.226499999999994,
+   "p": 0.00015
+  }
+ ],
+ "counters": [
+  {
+   "config": [
+    "commit",
+    "2",
+    "1"
+   ],
+   "event": "cpu_core/cycles/u",
+   "baseline": 738.4825322638889,
+   "pr16636": 719.8491343333334,
+   "harness": 0.6841377083333333,
+   "rep_spread": 25.289168833333335
+  },
+  {
+   "config": [
+    "commit",
+    "2",
+    "1"
+   ],
+   "event": "cpu_core/instructions/u",
+   "baseline": 1250.3684081111112,
+   "pr16636": 1227.2247976944445,
+   "harness": 0.36144441666666666,
+   "rep_spread": 0.6498455
+  },
+  {
+   "config": [
+    "commit",
+    "2",
+    "1"
+   ],
+   "event": "cpu_core/ld_blocks.store_forward/u",
+   "baseline": 9.7583245,
+   "pr16636": 4.137192833333334,
+   "harness": 9.166666666666666e-07,
+   "rep_spread": 1.01592175
+  },
+  {
+   "config": [
+    "commit",
+    "2",
+    "1"
+   ],
+   "event": "cpu_core/mem_inst_retired.all_loads/u",
+   "baseline": 353.10124225,
+   "pr16636": 351.03823275,
+   "harness": 0.10187566666666667,
+   "rep_spread": 0.13864191666666667
+  },
+  {
+   "config": [
+    "commit",
+    "2",
+    "1"
+   ],
+   "event": "cpu_core/mem_inst_retired.all_stores/u",
+   "baseline": 224.6997955,
+   "pr16636": 227.12555558333332,
+   "harness": 0.0567755,
+   "rep_spread": 0.08579825
+  },
+  {
+   "config": [
+    "commit",
+    "2",
+    "1"
+   ],
+   "event": "cpu_core/mem_inst_retired.lock_loads/u",
+   "baseline": 20.034668916666668,
+   "pr16636": 18.03474463888889,
+   "harness": 4.583333333333333e-06,
+   "rep_spread": 0.0013531666666666666
+  },
+  {
+   "config": [
+    "commit",
+    "2",
+    "1"
+   ],
+   "event": "cpu_core/mem_load_retired.l1_miss/u",
+   "baseline": 3.6023733611111113,
+   "pr16636": 3.534267527777778,
+   "harness": 0.008696916666666667,
+   "rep_spread": 0.21224825
+  },
+  {
+   "config": [
+    "commit",
+    "2",
+    "4"
+   ],
+   "event": "cpu_core/cycles/u",
+   "baseline": 2964.7064710694444,
+   "pr16636": 2461.3494839444443,
+   "harness": 13.296262458333333,
+   "rep_spread": 197.49767091666666
+  },
+  {
+   "config": [
+    "commit",
+    "2",
+    "4"
+   ],
+   "event": "cpu_core/instructions/u",
+   "baseline": 1296.5448049444444,
+   "pr16636": 1272.8038551388888,
+   "harness": 1.5858745,
+   "rep_spread": 2.4951030833333334
+  },
+  {
+   "config": [
+    "commit",
+    "2",
+    "4"
+   ],
+   "event": "cpu_core/ld_blocks.store_forward/u",
+   "baseline": 12.298640972222222,
+   "pr16636": 4.718731611111111,
+   "harness": 0.011703666666666666,
+   "rep_spread": 0.5276875833333333
+  },
+  {
+   "config": [
+    "commit",
+    "2",
+    "4"
+   ],
+   "event": "cpu_core/mem_inst_retired.all_loads/u",
+   "baseline": 362.52992355555557,
+   "pr16636": 360.16743147222223,
+   "harness": 0.4135599166666667,
+   "rep_spread": 0.49580958333333336
+  },
+  {
+   "config": [
+    "commit",
+    "2",
+    "4"
+   ],
+   "event": "cpu_core/mem_inst_retired.all_stores/u",
+   "baseline": 231.3828747777778,
+   "pr16636": 233.48538308333335,
+   "harness": 0.2505375,
+   "rep_spread": 0.34134658333333334
+  },
+  {
+   "config": [
+    "commit",
+    "2",
+    "4"
+   ],
+   "event": "cpu_core/mem_inst_retired.lock_loads/u",
+   "baseline": 20.111729666666665,
+   "pr16636": 18.08291275,
+   "harness": 0.032488916666666666,
+   "rep_spread": 0.005278083333333333
+  },
+  {
+   "config": [
+    "commit",
+    "2",
+    "4"
+   ],
+   "event": "cpu_core/mem_load_retired.l1_miss/u",
+   "baseline": 6.392538472222222,
+   "pr16636": 5.8965485,
+   "harness": 0.048334833333333334,
+   "rep_spread": 0.14947966666666668
+  },
+  {
+   "config": [
+    "rewards",
+    "1206",
+    "1"
+   ],
+   "event": "cpu_core/cycles/u",
+   "baseline": 499.12682960199004,
+   "pr16636": 437.12125555555554,
+   "harness": 0.7012412106135987,
+   "rep_spread": 17.58429295190713
+  },
+  {
+   "config": [
+    "rewards",
+    "1206",
+    "1"
+   ],
+   "event": "cpu_core/instructions/u",
+   "baseline": 808.8059437534549,
+   "pr16636": 718.2197389718076,
+   "harness": 0.35932728026533994,
+   "rep_spread": 0.1772594527363184
+  },
+  {
+   "config": [
+    "rewards",
+    "1206",
+    "1"
+   ],
+   "event": "cpu_core/ld_blocks.store_forward/u",
+   "baseline": 9.485979491431731,
+   "pr16636": 2.8755196241017136,
+   "harness": 1.2437810945273632e-06,
+   "rep_spread": 0.20430729684908788
+  },
+  {
+   "config": [
+    "rewards",
+    "1206",
+    "1"
+   ],
+   "event": "cpu_core/mem_inst_retired.all_loads/u",
+   "baseline": 232.67121456605858,
+   "pr16636": 210.64184181868436,
+   "harness": 0.10162703150912106,
+   "rep_spread": 0.017444527363184078
+  },
+  {
+   "config": [
+    "rewards",
+    "1206",
+    "1"
+   ],
+   "event": "cpu_core/mem_inst_retired.all_stores/u",
+   "baseline": 144.22185514096185,
+   "pr16636": 132.6644318684356,
+   "harness": 0.05667338308457712,
+   "rep_spread": 0.0009827529021558873
+  },
+  {
+   "config": [
+    "rewards",
+    "1206",
+    "1"
+   ],
+   "event": "cpu_core/mem_inst_retired.lock_loads/u",
+   "baseline": 16.042481592039803,
+   "pr16636": 12.045796959646214,
+   "harness": 1.451077943615257e-05,
+   "rep_spread": 1.6666666666666667e-05
+  },
+  {
+   "config": [
+    "rewards",
+    "1206",
+    "1"
+   ],
+   "event": "cpu_core/mem_load_retired.l1_miss/u",
+   "baseline": 2.551012631288004,
+   "pr16636": 2.500212907683803,
+   "harness": 0.012516666666666667,
+   "rep_spread": 0.1584903814262023
+  }
+ ]
+}

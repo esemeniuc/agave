@@ -1,0 +1,6 @@
+# started on Mon Dec 21 03:46:49 2026
+
+5977795637,,cpu_core/cycles/u,1410465027,100.00,,
+193472462,,cpu_core/mem_inst_retired.lock_loads/u,1410485290,100.00,,
+112861453,,cpu_core/ld_blocks.store_forward/u,1410479381,100.00,,
+30084915,,cpu_core/mem_load_retired.l1_miss/u,1410479395,100.00,,
